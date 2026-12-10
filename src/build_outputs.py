@@ -13,8 +13,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from generate_data import PLANNING_START, generate
-from mrp_engine import (classify_po_timing, eta_to_week, priority_band,
+from generate_data import generate
+from mrp_engine import (EXCESS_COVER_WEEKS, PLANNING_START, PUSH_OUT_DEFER_WEEKS,
+                        classify_po_timing, eta_to_week, priority_band,
                         risk_score, run_mrp, week_start)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,7 +69,7 @@ def item_risk(items, inventory, mrp, pos) -> pd.DataFrame:
             "risk_status": ("SHORTAGE" if len(first_short) else
                             "BELOW SAFETY STOCK" if len(first_below) and
                             int(first_below.week.min()) <= -(-part.lead_time_days // 7) else
-                            "EXCESS" if cover > 10 else "HEALTHY"),
+                            "EXCESS" if cover > EXCESS_COVER_WEEKS else "HEALTHY"),
         })
     return pd.DataFrame(rows).sort_values(
         ["risk_status", "excess_value_inr"], ascending=[True, False])
@@ -77,15 +78,19 @@ def item_risk(items, inventory, mrp, pos) -> pd.DataFrame:
 def supplier_scorecard(suppliers, history, pos) -> pd.DataFrame:
     hist = history.copy()
     hist["on_time"] = hist.delay_days == 0
+    hist["otif"] = hist.on_time & hist.in_full
     agg = hist.groupby("supplier_id").agg(
-        deliveries=("delay_days", "size"), otif_pct=("on_time", lambda s: round(s.mean() * 100, 1)),
+        deliveries=("delay_days", "size"),
+        otd_pct=("on_time", lambda s: round(s.mean() * 100, 1)),
+        in_full_pct=("in_full", lambda s: round(s.mean() * 100, 1)),
+        otif_pct=("otif", lambda s: round(s.mean() * 100, 1)),
         avg_delay_days=("delay_days", lambda s: round(s[s > 0].mean(), 1) if (s > 0).any() else 0),
         qty_received=("qty_received", "sum"), defect_qty=("defect_qty", "sum")).reset_index()
     agg["defect_rate_pct"] = (agg.defect_qty / agg.qty_received * 100).round(2)
     open_agg = pos[pos.open_qty > 0].groupby("supplier_id").agg(
         open_po_lines=("po_id", "size"), open_po_value_inr=("open_value_inr", "sum")).reset_index()
     out = suppliers.merge(agg, on="supplier_id").merge(open_agg, on="supplier_id", how="left")
-    out["reliability_grade"] = pd.cut(out.otif_pct, [0, 80, 88, 93, 100],
+    out["reliability_grade"] = pd.cut(out.otif_pct, [0, 80, 85, 90, 100],
                                       labels=["D-At risk", "C-Watch", "B-Reliable", "A-Excellent"]).astype(str)
     return out.sort_values("otif_pct", ascending=False)
 
@@ -145,8 +150,8 @@ def build_actions(items, inventory, mrp, pos, risk) -> pd.DataFrame:
                 f"(stock breaches safety stock week {int(need_week)}). Pull in / part-ship.")
         elif timing == "PUSH_OUT":
             add("PUSH_OUT", po.part_id, po.supplier_id, po.open_qty, po.open_value_inr,
-                None, po.revised_eta, po.revised_eta + timedelta(weeks=4), "Buyer",
-                f"{po.po_id}: {r.weeks_of_cover:.1f} weeks of cover already; deferring 4 weeks "
+                None, po.revised_eta, po.revised_eta + timedelta(weeks=PUSH_OUT_DEFER_WEEKS), "Buyer",
+                f"{po.po_id}: {r.weeks_of_cover:.1f} weeks of cover already; deferring {PUSH_OUT_DEFER_WEEKS} weeks "
                 f"defers INR {po.open_value_inr:,.0f} of cash outflow without supply risk.")
         if po.revised_eta < PLANNING_START:
             add("OVERDUE_PO", po.part_id, po.supplier_id, po.open_qty, po.open_value_inr,
@@ -193,7 +198,8 @@ def po_tracker(pos, items, risk) -> pd.DataFrame:
                            if pd.notna(risk_i.loc[r.part_id].first_below_safety_week) else None,
                            risk_i.loc[r.part_id].weeks_of_cover) if r.open_qty > 0 else "CLOSED"
         for r in df.itertuples()]
-    return df.sort_values(["overdue", "revised_eta"], ascending=[False, True])
+    return df.sort_values(["overdue", "revised_eta", "po_id"],
+                          ascending=[False, True, True]).reset_index(drop=True)
 
 
 def compute_kpis(items, mrp, actions, pos, risk, scorecard) -> dict:
@@ -223,9 +229,14 @@ def compute_kpis(items, mrp, actions, pos, risk, scorecard) -> dict:
         "quality_hold_parts": int(len(act("QUALITY_HOLD"))),
         "total_actions": int(len(actions)),
         "p1_critical_actions": int((actions.priority == "P1-Critical").sum()),
+        "median_weeks_of_cover": round(float(risk.weeks_of_cover.median()), 1),
+        "excess_parts": int((risk.risk_status == "EXCESS").sum()),
+        "healthy_parts": int((risk.risk_status == "HEALTHY").sum()),
         "avg_supplier_otif_pct": round(float(scorecard.otif_pct.mean()), 1),
+        "avg_supplier_otd_pct": round(float(scorecard.otd_pct.mean()), 1),
         "worst_supplier": scorecard.iloc[-1].supplier_name,
         "worst_supplier_otif_pct": float(scorecard.iloc[-1].otif_pct),
+        "worst_supplier_open_exposure_inr": round(float(scorecard.iloc[-1].open_po_value_inr), 2),
     }
     return kpis
 
@@ -270,10 +281,17 @@ def main() -> None:
     (PROC / "kpi_summary.json").write_text(json.dumps(kpis, indent=2))
     print(json.dumps(kpis, indent=2))
 
-    from reports import build_excel, build_html
+    from reports import build_excel, build_html, update_readme, write_analysis
     build_excel(ROOT, kpis, mrp_out, actions, tracker, risk, scorecard)
-    build_html(ROOT, kpis, actions, risk, scorecard)
-    print("Excel + HTML dashboard written.")
+    build_html(ROOT, kpis, actions, risk, scorecard, mrp_out)
+    update_readme(ROOT, kpis)
+    write_analysis(ROOT, kpis, risk, scorecard, actions)
+    try:  # optional README preview image (needs matplotlib)
+        from make_preview import build_preview
+        build_preview(ROOT, risk, mrp_out, actions, scorecard)
+    except ImportError:
+        print("matplotlib not installed: skipped docs/dashboard_preview.png")
+    print("Excel + HTML dashboard + README KPI block written.")
 
 
 if __name__ == "__main__":

@@ -21,8 +21,12 @@ from datetime import date, timedelta
 import numpy as np
 import pandas as pd
 
-PLANNING_START = date(2026, 12, 14)
+PLANNING_START = date(2026, 12, 14)   # Monday; week 1 starts here
 HORIZON_WEEKS = 12
+EXCESS_COVER_WEEKS = 12      # above this, supply is "excess" (push-out candidate)
+PULL_IN_TOLERANCE_DAYS = 7   # ETA later than need date + this => pull-in
+PUSH_OUT_WINDOW_WEEKS = 4    # push-out only if the PO lands within this window
+PUSH_OUT_DEFER_WEEKS = 4     # how far a push-out defers the receipt
 
 
 def week_start(week: int) -> date:
@@ -113,15 +117,24 @@ def classify_po_timing(eta: date, need_date: date | None, excess_cover_weeks: fl
                        planning_start: date = PLANNING_START) -> str:
     """Classify an open PO line for buyer action.
 
-    PULL_IN  : ETA lands more than 7 days after the date the part is needed.
-    PUSH_OUT : part has > 12 weeks of cover and the PO arrives within
-               4 weeks, so cash can be deferred without hurting supply.
+    PULL_IN  : ETA lands more than 7 days after the date the part is needed,
+               and the part is not in excess (an excess part never needs
+               supply pulled forward).
+    PUSH_OUT : part has > 12 weeks of cover, no near-term need, and the PO
+               arrives within 4 weeks, so cash can be deferred without
+               hurting supply.
     ON_TRACK : neither.
+
+    PULL_IN and PUSH_OUT are mutually exclusive by construction (cover <= 12
+    vs. > 12 weeks), so one part never gets contradictory advice.
     """
-    if need_date is not None and eta > need_date + timedelta(days=7):
+    is_excess = excess_cover_weeks > EXCESS_COVER_WEEKS
+    if (need_date is not None and not is_excess
+            and eta > need_date + timedelta(days=PULL_IN_TOLERANCE_DAYS)):
         return "PULL_IN"
     near_term_need = need_date is not None and need_date <= planning_start + timedelta(weeks=6)
-    if excess_cover_weeks > 12 and not near_term_need and eta <= planning_start + timedelta(weeks=4):
+    if (is_excess and not near_term_need
+            and eta <= planning_start + timedelta(weeks=PUSH_OUT_WINDOW_WEEKS)):
         return "PUSH_OUT"
     return "ON_TRACK"
 

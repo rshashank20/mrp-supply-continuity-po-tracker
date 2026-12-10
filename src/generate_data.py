@@ -13,9 +13,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from mrp_engine import HORIZON_WEEKS, PLANNING_START, week_start  # noqa: E402
+
 SEED = 42
-PLANNING_START = date(2026, 12, 14)  # Monday; week 1 starts here
-HORIZON_WEEKS = 12
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 
@@ -67,11 +67,6 @@ ASSEMBLIES = [
     ("ASM03", "Wafer Handling Stage", 3), ("ASM04", "Thermal Control Unit", 5),
     ("ASM05", "Pneumatic Control Cabinet", 7), ("ASM06", "Sensor Integration Rack", 5),
 ]
-
-
-def week_start(week: int) -> date:
-    """1-indexed planning week -> Monday date."""
-    return PLANNING_START + timedelta(weeks=week - 1)
 
 
 def generate() -> dict[str, pd.DataFrame]:
