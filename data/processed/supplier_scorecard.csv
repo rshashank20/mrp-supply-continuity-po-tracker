@@ -1,0 +1,13 @@
+supplier_id,supplier_name,categories,base_otif,base_defect_rate_pct,lead_time_cv,payment_terms_days,deliveries,otif_pct,avg_delay_days,qty_received,defect_qty,defect_rate_pct,open_po_lines,open_po_value_inr,reliability_grade
+SUP09,TorqueFast Hardware,Fasteners,0.96,0.6,0.1,30,57,98.2,10.0,16133,88,0.55,5,674908.38,A-Excellent
+SUP06,PneumaFlow Controls,Pneumatics,0.89,1.1,0.22,60,64,96.9,13.0,16592,181,1.09,10,3632397.13,A-Excellent
+SUP05,SenseCore Instruments,Sensors,0.95,0.4,0.12,45,59,96.6,8.0,12982,63,0.49,11,9653987.03,A-Excellent
+SUP03,VoltEdge Electronics,Electronics,0.91,0.5,0.18,45,53,94.3,10.0,12713,69,0.54,6,7604123.53,A-Excellent
+SUP11,OptiSignal Devices,Sensors; Electronics,0.88,1.2,0.25,45,67,94.0,9.8,16051,179,1.12,6,2856359.02,A-Excellent
+SUP02,Apex CNC Systems,Machined Parts; Fasteners,0.86,1.6,0.28,60,56,92.9,16.5,13841,228,1.65,29,4237715.93,B-Reliable
+SUP01,PrecisionWorks Components,Machined Parts,0.93,0.8,0.15,30,41,92.7,4.7,8675,65,0.75,5,3145274.86,B-Reliable
+SUP08,HarnessPro Cables,Cables & Harness,0.9,0.9,0.2,60,62,91.9,7.2,14970,142,0.95,9,907113.4400000001,B-Reliable
+SUP10,MechaSeal Industries,Machined Parts; Pneumatics,0.84,1.4,0.3,30,56,89.3,17.0,14404,176,1.22,26,9539588.2,B-Reliable
+SUP07,AirLogic Valves,Pneumatics; Sensors,0.78,2.6,0.42,30,55,85.5,22.8,13645,361,2.65,21,8915691.57,C-Watch
+SUP04,CircuitNest India,Electronics; Cables & Harness,0.82,1.9,0.35,45,51,84.3,19.6,12129,225,1.86,25,7347508.06,C-Watch
+SUP12,GlobalParts Sourcing,Fasteners; Cables & Harness; Electronics,0.75,3.1,0.48,60,45,60.0,12.7,12451,397,3.19,27,7977665.63,D-At risk

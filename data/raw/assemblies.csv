@@ -1,0 +1,7 @@
+assembly_id,assembly_name,base_weekly_demand
+ASM01,Vacuum Chamber Module,4
+ASM02,Gas Delivery Panel,6
+ASM03,Wafer Handling Stage,3
+ASM04,Thermal Control Unit,5
+ASM05,Pneumatic Control Cabinet,7
+ASM06,Sensor Integration Rack,5

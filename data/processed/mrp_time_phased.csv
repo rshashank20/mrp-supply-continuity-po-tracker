@@ -1,0 +1,721 @@
+part_id,week,week_start,gross_requirement,scheduled_receipts,pab_before_planned,safety_stock,net_requirement,planned_order_receipt,projected_available_balance,planned_release_week,release_past_due,below_safety_stock,projected_shortage,part_name,category
+P001,1,2026-12-14,12.2,0.0,47.8,20,0.0,0,47.8,,False,False,False,Vacuum Flange,Machined Parts
+P001,2,2026-12-21,21.3,0.0,26.5,20,0.0,0,26.5,,False,False,False,Vacuum Flange,Machined Parts
+P001,3,2026-12-28,18.3,0.0,8.2,20,11.8,15,23.2,-2.0,True,True,False,Vacuum Flange,Machined Parts
+P001,4,2027-01-04,15.2,75.0,83.0,20,0.0,0,83.0,,False,False,False,Vacuum Flange,Machined Parts
+P001,5,2027-01-11,21.3,0.0,61.6,20,0.0,0,61.6,,False,False,False,Vacuum Flange,Machined Parts
+P001,6,2027-01-18,21.3,55.0,95.3,20,0.0,0,95.3,,False,False,False,Vacuum Flange,Machined Parts
+P001,7,2027-01-25,12.2,0.0,83.1,20,0.0,0,83.1,,False,False,False,Vacuum Flange,Machined Parts
+P001,8,2027-02-01,18.3,0.0,64.8,20,0.0,0,64.8,,False,False,False,Vacuum Flange,Machined Parts
+P001,9,2027-02-08,18.3,0.0,46.6,20,0.0,0,46.6,,False,False,False,Vacuum Flange,Machined Parts
+P001,10,2027-02-15,18.3,0.0,28.3,20,0.0,0,28.3,,False,False,False,Vacuum Flange,Machined Parts
+P001,11,2027-02-22,21.3,0.0,6.9,20,13.1,15,21.9,6.0,False,True,False,Vacuum Flange,Machined Parts
+P001,12,2027-03-01,15.2,0.0,6.7,20,13.3,15,21.7,7.0,False,True,False,Vacuum Flange,Machined Parts
+P002,1,2026-12-14,3.1,0.0,-1.1,4,5.1,10,8.9,-6.0,True,True,True,Chamber Bracket,Machined Parts
+P002,2,2026-12-21,3.1,0.0,5.8,4,0.0,0,5.8,,False,False,False,Chamber Bracket,Machined Parts
+P002,3,2026-12-28,3.1,0.0,2.6,4,1.4,10,12.6,-4.0,True,True,False,Chamber Bracket,Machined Parts
+P002,4,2027-01-04,3.1,10.0,19.5,4,0.0,0,19.5,,False,False,False,Chamber Bracket,Machined Parts
+P002,5,2027-01-11,4.2,0.0,15.4,4,0.0,0,15.4,,False,False,False,Chamber Bracket,Machined Parts
+P002,6,2027-01-18,2.1,0.0,13.3,4,0.0,0,13.3,,False,False,False,Chamber Bracket,Machined Parts
+P002,7,2027-01-25,3.1,0.0,10.2,4,0.0,0,10.2,,False,False,False,Chamber Bracket,Machined Parts
+P002,8,2027-02-01,3.1,0.0,7.0,4,0.0,0,7.0,,False,False,False,Chamber Bracket,Machined Parts
+P002,9,2027-02-08,3.1,0.0,3.9,4,0.1,10,13.9,2.0,False,True,False,Chamber Bracket,Machined Parts
+P002,10,2027-02-15,3.1,0.0,10.8,4,0.0,0,10.8,,False,False,False,Chamber Bracket,Machined Parts
+P002,11,2027-02-22,4.2,0.0,6.7,4,0.0,0,6.7,,False,False,False,Chamber Bracket,Machined Parts
+P002,12,2027-03-01,4.2,0.0,2.5,4,1.5,10,12.5,5.0,False,True,False,Chamber Bracket,Machined Parts
+P003,1,2026-12-14,15.0,0.0,-5.0,15,20.0,25,20.0,-6.0,True,True,True,Precision Shaft,Machined Parts
+P003,2,2026-12-21,12.0,0.0,7.9,15,7.1,10,17.9,-5.0,True,True,False,Precision Shaft,Machined Parts
+P003,3,2026-12-28,15.0,25.0,27.9,15,0.0,0,27.9,,False,False,False,Precision Shaft,Machined Parts
+P003,4,2027-01-04,12.0,0.0,15.9,15,0.0,0,15.9,,False,False,False,Precision Shaft,Machined Parts
+P003,5,2027-01-11,15.0,0.0,0.8,15,14.2,15,15.8,-2.0,True,True,False,Precision Shaft,Machined Parts
+P003,6,2027-01-18,15.0,40.0,40.8,15,0.0,0,40.8,,False,False,False,Precision Shaft,Machined Parts
+P003,7,2027-01-25,12.0,0.0,28.8,15,0.0,0,28.8,,False,False,False,Precision Shaft,Machined Parts
+P003,8,2027-02-01,12.0,0.0,16.8,15,0.0,0,16.8,,False,False,False,Precision Shaft,Machined Parts
+P003,9,2027-02-08,9.0,0.0,7.7,15,7.3,10,17.7,2.0,False,True,False,Precision Shaft,Machined Parts
+P003,10,2027-02-15,15.0,0.0,2.7,15,12.3,15,17.7,3.0,False,True,False,Precision Shaft,Machined Parts
+P003,11,2027-02-22,9.0,0.0,8.7,15,6.3,10,18.7,4.0,False,True,False,Precision Shaft,Machined Parts
+P003,12,2027-03-01,9.0,0.0,9.7,15,5.3,10,19.7,5.0,False,True,False,Precision Shaft,Machined Parts
+P004,1,2026-12-14,18.4,0.0,129.6,25,0.0,0,129.6,,False,False,False,Mounting Plate,Machined Parts
+P004,2,2026-12-21,22.4,0.0,107.2,25,0.0,0,107.2,,False,False,False,Mounting Plate,Machined Parts
+P004,3,2026-12-28,22.4,0.0,84.8,25,0.0,0,84.8,,False,False,False,Mounting Plate,Machined Parts
+P004,4,2027-01-04,18.3,0.0,66.5,25,0.0,0,66.5,,False,False,False,Mounting Plate,Machined Parts
+P004,5,2027-01-11,24.5,0.0,42.0,25,0.0,0,42.0,,False,False,False,Mounting Plate,Machined Parts
+P004,6,2027-01-18,24.5,0.0,17.5,25,7.5,25,42.5,0.0,True,True,False,Mounting Plate,Machined Parts
+P004,7,2027-01-25,16.3,75.0,101.2,25,0.0,0,101.2,,False,False,False,Mounting Plate,Machined Parts
+P004,8,2027-02-01,20.4,50.0,130.8,25,0.0,0,130.8,,False,False,False,Mounting Plate,Machined Parts
+P004,9,2027-02-08,18.3,0.0,112.5,25,0.0,0,112.5,,False,False,False,Mounting Plate,Machined Parts
+P004,10,2027-02-15,22.4,0.0,90.1,25,0.0,0,90.1,,False,False,False,Mounting Plate,Machined Parts
+P004,11,2027-02-22,20.4,0.0,69.7,25,0.0,0,69.7,,False,False,False,Mounting Plate,Machined Parts
+P004,12,2027-03-01,16.3,0.0,53.4,25,0.0,0,53.4,,False,False,False,Mounting Plate,Machined Parts
+P005,1,2026-12-14,36.9,153.0,191.1,42,0.0,0,191.1,,False,False,False,Valve Body,Machined Parts
+P005,2,2026-12-21,38.9,0.0,152.3,42,0.0,0,152.3,,False,False,False,Valve Body,Machined Parts
+P005,3,2026-12-28,39.9,160.0,272.4,42,0.0,0,272.4,,False,False,False,Valve Body,Machined Parts
+P005,4,2027-01-04,43.0,0.0,229.4,42,0.0,0,229.4,,False,False,False,Valve Body,Machined Parts
+P005,5,2027-01-11,46.0,0.0,183.3,42,0.0,0,183.3,,False,False,False,Valve Body,Machined Parts
+P005,6,2027-01-18,36.8,0.0,146.5,42,0.0,0,146.5,,False,False,False,Valve Body,Machined Parts
+P005,7,2027-01-25,35.9,0.0,110.6,42,0.0,0,110.6,,False,False,False,Valve Body,Machined Parts
+P005,8,2027-02-01,42.0,0.0,68.6,42,0.0,0,68.6,,False,False,False,Valve Body,Machined Parts
+P005,9,2027-02-08,33.7,60.0,94.9,42,0.0,0,94.9,,False,False,False,Valve Body,Machined Parts
+P005,10,2027-02-15,39.9,0.0,55.0,42,0.0,0,55.0,,False,False,False,Valve Body,Machined Parts
+P005,11,2027-02-22,46.0,0.0,9.0,42,33.0,50,59.0,6.0,False,True,False,Valve Body,Machined Parts
+P005,12,2027-03-01,39.9,0.0,19.1,42,22.9,50,69.1,7.0,False,True,False,Valve Body,Machined Parts
+P006,1,2026-12-14,6.1,20.0,29.9,4,0.0,0,29.9,,False,False,False,Heat Sink Block,Machined Parts
+P006,2,2026-12-21,5.1,0.0,24.8,4,0.0,0,24.8,,False,False,False,Heat Sink Block,Machined Parts
+P006,3,2026-12-28,7.2,0.0,17.6,4,0.0,0,17.6,,False,False,False,Heat Sink Block,Machined Parts
+P006,4,2027-01-04,7.2,25.0,35.4,4,0.0,0,35.4,,False,False,False,Heat Sink Block,Machined Parts
+P006,5,2027-01-11,6.1,0.0,29.3,4,0.0,0,29.3,,False,False,False,Heat Sink Block,Machined Parts
+P006,6,2027-01-18,5.1,0.0,24.2,4,0.0,0,24.2,,False,False,False,Heat Sink Block,Machined Parts
+P006,7,2027-01-25,5.1,0.0,19.1,4,0.0,0,19.1,,False,False,False,Heat Sink Block,Machined Parts
+P006,8,2027-02-01,5.1,0.0,14.0,4,0.0,0,14.0,,False,False,False,Heat Sink Block,Machined Parts
+P006,9,2027-02-08,5.1,0.0,8.9,4,0.0,0,8.9,,False,False,False,Heat Sink Block,Machined Parts
+P006,10,2027-02-15,7.2,0.0,1.7,4,2.3,10,11.7,4.0,False,True,False,Heat Sink Block,Machined Parts
+P006,11,2027-02-22,6.1,0.0,5.6,4,0.0,0,5.6,,False,False,False,Heat Sink Block,Machined Parts
+P006,12,2027-03-01,6.1,0.0,-0.6,4,4.6,10,9.4,6.0,False,True,True,Heat Sink Block,Machined Parts
+P007,1,2026-12-14,10.1,0.0,27.9,14,0.0,0,27.9,,False,False,False,Guide Rail Block,Machined Parts
+P007,2,2026-12-21,10.1,0.0,17.7,14,0.0,0,17.7,,False,False,False,Guide Rail Block,Machined Parts
+P007,3,2026-12-28,10.1,0.0,7.6,14,6.4,7,14.6,-4.0,True,True,False,Guide Rail Block,Machined Parts
+P007,4,2027-01-04,12.2,0.0,2.4,14,11.6,12,14.4,-3.0,True,True,False,Guide Rail Block,Machined Parts
+P007,5,2027-01-11,12.2,0.0,2.2,14,11.8,12,14.2,-2.0,True,True,False,Guide Rail Block,Machined Parts
+P007,6,2027-01-18,10.1,0.0,4.1,14,9.9,10,14.1,-1.0,True,True,False,Guide Rail Block,Machined Parts
+P007,7,2027-01-25,10.1,0.0,3.9,14,10.1,11,14.9,0.0,True,True,False,Guide Rail Block,Machined Parts
+P007,8,2027-02-01,12.2,21.0,23.7,14,0.0,0,23.7,,False,False,False,Guide Rail Block,Machined Parts
+P007,9,2027-02-08,8.1,0.0,15.6,14,0.0,0,15.6,,False,False,False,Guide Rail Block,Machined Parts
+P007,10,2027-02-15,10.1,25.0,30.5,14,0.0,0,30.5,,False,False,False,Guide Rail Block,Machined Parts
+P007,11,2027-02-22,12.2,0.0,18.3,14,0.0,0,18.3,,False,False,False,Guide Rail Block,Machined Parts
+P007,12,2027-03-01,10.1,0.0,8.1,14,5.9,6,14.1,5.0,False,True,False,Guide Rail Block,Machined Parts
+P008,1,2026-12-14,58.7,0.0,112.3,30,0.0,0,112.3,,False,False,False,Seal Housing,Machined Parts
+P008,2,2026-12-21,57.7,219.0,273.5,30,0.0,0,273.5,,False,False,False,Seal Housing,Machined Parts
+P008,3,2026-12-28,71.1,167.0,369.4,30,0.0,0,369.4,,False,False,False,Seal Housing,Machined Parts
+P008,4,2027-01-04,57.7,0.0,311.8,30,0.0,0,311.8,,False,False,False,Seal Housing,Machined Parts
+P008,5,2027-01-11,67.0,0.0,244.8,30,0.0,0,244.8,,False,False,False,Seal Housing,Machined Parts
+P008,6,2027-01-18,56.7,0.0,188.1,30,0.0,0,188.1,,False,False,False,Seal Housing,Machined Parts
+P008,7,2027-01-25,52.6,0.0,135.5,30,0.0,0,135.5,,False,False,False,Seal Housing,Machined Parts
+P008,8,2027-02-01,56.7,0.0,78.8,30,0.0,0,78.8,,False,False,False,Seal Housing,Machined Parts
+P008,9,2027-02-08,52.6,0.0,26.3,30,3.7,20,46.3,5.0,False,True,False,Seal Housing,Machined Parts
+P008,10,2027-02-15,67.0,0.0,-20.7,30,50.7,51,30.3,6.0,False,True,True,Seal Housing,Machined Parts
+P008,11,2027-02-22,60.8,0.0,-30.5,30,60.5,61,30.5,7.0,False,True,True,Seal Housing,Machined Parts
+P008,12,2027-03-01,62.9,0.0,-32.4,30,62.4,63,30.6,8.0,False,True,True,Seal Housing,Machined Parts
+P009,1,2026-12-14,5.1,0.0,1.9,7,5.1,100,101.9,-5.0,True,True,False,Motor Adapter,Machined Parts
+P009,2,2026-12-21,5.1,100.0,196.8,7,0.0,0,196.8,,False,False,False,Motor Adapter,Machined Parts
+P009,3,2026-12-28,5.1,0.0,191.7,7,0.0,0,191.7,,False,False,False,Motor Adapter,Machined Parts
+P009,4,2027-01-04,6.1,0.0,185.6,7,0.0,0,185.6,,False,False,False,Motor Adapter,Machined Parts
+P009,5,2027-01-11,6.1,0.0,179.5,7,0.0,0,179.5,,False,False,False,Motor Adapter,Machined Parts
+P009,6,2027-01-18,5.1,0.0,174.4,7,0.0,0,174.4,,False,False,False,Motor Adapter,Machined Parts
+P009,7,2027-01-25,5.1,0.0,169.3,7,0.0,0,169.3,,False,False,False,Motor Adapter,Machined Parts
+P009,8,2027-02-01,6.1,0.0,163.2,7,0.0,0,163.2,,False,False,False,Motor Adapter,Machined Parts
+P009,9,2027-02-08,4.1,0.0,159.2,7,0.0,0,159.2,,False,False,False,Motor Adapter,Machined Parts
+P009,10,2027-02-15,5.1,100.0,254.1,7,0.0,0,254.1,,False,False,False,Motor Adapter,Machined Parts
+P009,11,2027-02-22,6.1,0.0,248.0,7,0.0,0,248.0,,False,False,False,Motor Adapter,Machined Parts
+P009,12,2027-03-01,5.1,0.0,242.9,7,0.0,0,242.9,,False,False,False,Motor Adapter,Machined Parts
+P010,1,2026-12-14,32.9,0.0,233.1,32,0.0,0,233.1,,False,False,False,Alignment Fixture,Machined Parts
+P010,2,2026-12-21,28.8,121.0,325.2,32,0.0,0,325.2,,False,False,False,Alignment Fixture,Machined Parts
+P010,3,2026-12-28,35.0,0.0,290.2,32,0.0,0,290.2,,False,False,False,Alignment Fixture,Machined Parts
+P010,4,2027-01-04,35.0,0.0,255.2,32,0.0,0,255.2,,False,False,False,Alignment Fixture,Machined Parts
+P010,5,2027-01-11,35.0,0.0,220.2,32,0.0,0,220.2,,False,False,False,Alignment Fixture,Machined Parts
+P010,6,2027-01-18,30.9,0.0,189.3,32,0.0,0,189.3,,False,False,False,Alignment Fixture,Machined Parts
+P010,7,2027-01-25,28.8,118.0,278.5,32,0.0,0,278.5,,False,False,False,Alignment Fixture,Machined Parts
+P010,8,2027-02-01,30.9,0.0,247.6,32,0.0,0,247.6,,False,False,False,Alignment Fixture,Machined Parts
+P010,9,2027-02-08,24.7,0.0,222.9,32,0.0,0,222.9,,False,False,False,Alignment Fixture,Machined Parts
+P010,10,2027-02-15,35.0,91.0,278.9,32,0.0,0,278.9,,False,False,False,Alignment Fixture,Machined Parts
+P010,11,2027-02-22,30.9,0.0,248.0,32,0.0,0,248.0,,False,False,False,Alignment Fixture,Machined Parts
+P010,12,2027-03-01,28.8,0.0,219.1,32,0.0,0,219.1,,False,False,False,Alignment Fixture,Machined Parts
+P011,1,2026-12-14,5.0,0.0,20.0,7,0.0,0,20.0,,False,False,False,Gas Manifold Block,Machined Parts
+P011,2,2026-12-21,5.0,0.0,14.9,7,0.0,0,14.9,,False,False,False,Gas Manifold Block,Machined Parts
+P011,3,2026-12-28,5.0,0.0,9.9,7,0.0,0,9.9,,False,False,False,Gas Manifold Block,Machined Parts
+P011,4,2027-01-04,6.1,0.0,3.8,7,3.2,10,13.8,-2.0,True,True,False,Gas Manifold Block,Machined Parts
+P011,5,2027-01-11,6.1,21.0,28.8,7,0.0,0,28.8,,False,False,False,Gas Manifold Block,Machined Parts
+P011,6,2027-01-18,5.0,0.0,23.7,7,0.0,0,23.7,,False,False,False,Gas Manifold Block,Machined Parts
+P011,7,2027-01-25,5.0,0.0,18.7,7,0.0,0,18.7,,False,False,False,Gas Manifold Block,Machined Parts
+P011,8,2027-02-01,6.1,0.0,12.6,7,0.0,0,12.6,,False,False,False,Gas Manifold Block,Machined Parts
+P011,9,2027-02-08,4.0,0.0,8.6,7,0.0,0,8.6,,False,False,False,Gas Manifold Block,Machined Parts
+P011,10,2027-02-15,5.0,0.0,3.5,7,3.5,10,13.5,4.0,False,True,False,Gas Manifold Block,Machined Parts
+P011,11,2027-02-22,6.1,0.0,7.5,7,0.0,0,7.5,,False,False,False,Gas Manifold Block,Machined Parts
+P011,12,2027-03-01,5.0,0.0,2.4,7,4.6,10,12.4,6.0,False,True,False,Gas Manifold Block,Machined Parts
+P012,1,2026-12-14,5.0,0.0,6.0,6,0.0,5,11.0,-4.0,True,True,False,Bearing Housing,Machined Parts
+P012,2,2026-12-21,5.0,0.0,5.9,6,0.1,5,10.9,-3.0,True,True,False,Bearing Housing,Machined Parts
+P012,3,2026-12-28,5.0,10.0,15.9,6,0.0,0,15.9,,False,False,False,Bearing Housing,Machined Parts
+P012,4,2027-01-04,6.0,0.0,9.8,6,0.0,0,9.8,,False,False,False,Bearing Housing,Machined Parts
+P012,5,2027-01-11,6.0,7.0,10.8,6,0.0,0,10.8,,False,False,False,Bearing Housing,Machined Parts
+P012,6,2027-01-18,5.0,36.0,41.8,6,0.0,0,41.8,,False,False,False,Bearing Housing,Machined Parts
+P012,7,2027-01-25,5.0,0.0,36.7,6,0.0,0,36.7,,False,False,False,Bearing Housing,Machined Parts
+P012,8,2027-02-01,6.0,0.0,30.7,6,0.0,0,30.7,,False,False,False,Bearing Housing,Machined Parts
+P012,9,2027-02-08,4.0,0.0,26.7,6,0.0,0,26.7,,False,False,False,Bearing Housing,Machined Parts
+P012,10,2027-02-15,5.0,0.0,21.6,6,0.0,0,21.6,,False,False,False,Bearing Housing,Machined Parts
+P012,11,2027-02-22,6.0,22.0,37.6,6,0.0,0,37.6,,False,False,False,Bearing Housing,Machined Parts
+P012,12,2027-03-01,5.0,0.0,32.5,6,0.0,0,32.5,,False,False,False,Bearing Housing,Machined Parts
+P013,1,2026-12-14,19.2,0.0,82.8,36,0.0,0,82.8,,False,False,False,Controller PCB,Electronics
+P013,2,2026-12-21,21.2,0.0,61.6,36,0.0,0,61.6,,False,False,False,Controller PCB,Electronics
+P013,3,2026-12-28,22.3,46.0,85.3,36,0.0,0,85.3,,False,False,False,Controller PCB,Electronics
+P013,4,2027-01-04,21.2,0.0,64.1,36,0.0,0,64.1,,False,False,False,Controller PCB,Electronics
+P013,5,2027-01-11,25.3,0.0,38.8,36,0.0,0,38.8,,False,False,False,Controller PCB,Electronics
+P013,6,2027-01-18,18.2,54.0,74.6,36,0.0,0,74.6,,False,False,False,Controller PCB,Electronics
+P013,7,2027-01-25,18.2,0.0,56.4,36,0.0,0,56.4,,False,False,False,Controller PCB,Electronics
+P013,8,2027-02-01,20.2,0.0,36.2,36,0.0,0,36.2,,False,False,False,Controller PCB,Electronics
+P013,9,2027-02-08,20.2,0.0,15.9,36,20.1,21,36.9,0.0,True,True,False,Controller PCB,Electronics
+P013,10,2027-02-15,22.3,0.0,14.7,36,21.3,22,36.7,1.0,False,True,False,Controller PCB,Electronics
+P013,11,2027-02-22,25.3,38.0,49.4,36,0.0,0,49.4,,False,False,False,Controller PCB,Electronics
+P013,12,2027-03-01,23.2,0.0,26.2,36,9.8,10,36.2,3.0,False,True,False,Controller PCB,Electronics
+P014,1,2026-12-14,33.7,0.0,22.3,70,47.7,48,70.3,-6.0,True,True,False,Power Supply Module,Electronics
+P014,2,2026-12-21,30.7,0.0,39.6,70,30.4,31,70.6,-5.0,True,True,False,Power Supply Module,Electronics
+P014,3,2026-12-28,36.8,0.0,33.8,70,36.2,37,70.8,-4.0,True,True,False,Power Supply Module,Electronics
+P014,4,2027-01-04,39.9,0.0,31.0,70,39.0,40,71.0,-3.0,True,True,False,Power Supply Module,Electronics
+P014,5,2027-01-11,36.8,0.0,34.2,70,35.8,36,70.2,-2.0,True,True,False,Power Supply Module,Electronics
+P014,6,2027-01-18,30.7,103.0,142.5,70,0.0,0,142.5,,False,False,False,Power Supply Module,Electronics
+P014,7,2027-01-25,30.7,0.0,111.9,70,0.0,0,111.9,,False,False,False,Power Supply Module,Electronics
+P014,8,2027-02-01,33.7,0.0,78.2,70,0.0,0,78.2,,False,False,False,Power Supply Module,Electronics
+P014,9,2027-02-08,27.6,0.0,50.6,70,19.4,20,70.6,2.0,False,True,False,Power Supply Module,Electronics
+P014,10,2027-02-15,36.8,132.0,165.8,70,0.0,0,165.8,,False,False,False,Power Supply Module,Electronics
+P014,11,2027-02-22,36.8,0.0,129.0,70,0.0,0,129.0,,False,False,False,Power Supply Module,Electronics
+P014,12,2027-03-01,33.7,80.0,175.2,70,0.0,0,175.2,,False,False,False,Power Supply Module,Electronics
+P015,1,2026-12-14,11.1,50.0,97.9,15,0.0,0,97.9,,False,False,False,Stepper Driver,Electronics
+P015,2,2026-12-21,10.1,0.0,87.7,15,0.0,0,87.7,,False,False,False,Stepper Driver,Electronics
+P015,3,2026-12-28,11.1,50.0,126.6,15,0.0,0,126.6,,False,False,False,Stepper Driver,Electronics
+P015,4,2027-01-04,10.1,0.0,116.5,15,0.0,0,116.5,,False,False,False,Stepper Driver,Electronics
+P015,5,2027-01-11,13.2,0.0,103.3,15,0.0,0,103.3,,False,False,False,Stepper Driver,Electronics
+P015,6,2027-01-18,9.1,50.0,144.2,15,0.0,0,144.2,,False,False,False,Stepper Driver,Electronics
+P015,7,2027-01-25,10.1,0.0,134.1,15,0.0,0,134.1,,False,False,False,Stepper Driver,Electronics
+P015,8,2027-02-01,10.1,0.0,124.0,15,0.0,0,124.0,,False,False,False,Stepper Driver,Electronics
+P015,9,2027-02-08,9.1,0.0,114.9,15,0.0,0,114.9,,False,False,False,Stepper Driver,Electronics
+P015,10,2027-02-15,11.1,0.0,103.7,15,0.0,0,103.7,,False,False,False,Stepper Driver,Electronics
+P015,11,2027-02-22,11.1,0.0,92.6,15,0.0,0,92.6,,False,False,False,Stepper Driver,Electronics
+P015,12,2027-03-01,11.1,0.0,81.4,15,0.0,0,81.4,,False,False,False,Stepper Driver,Electronics
+P016,1,2026-12-14,6.0,0.0,14.0,10,0.0,0,14.0,,False,False,False,I/O Expansion Board,Electronics
+P016,2,2026-12-21,5.0,0.0,8.9,10,1.1,20,28.9,-3.0,True,True,False,I/O Expansion Board,Electronics
+P016,3,2026-12-28,7.0,0.0,21.9,10,0.0,0,21.9,,False,False,False,I/O Expansion Board,Electronics
+P016,4,2027-01-04,7.0,22.0,36.9,10,0.0,0,36.9,,False,False,False,I/O Expansion Board,Electronics
+P016,5,2027-01-11,6.0,0.0,30.9,10,0.0,0,30.9,,False,False,False,I/O Expansion Board,Electronics
+P016,6,2027-01-18,5.0,0.0,25.8,10,0.0,0,25.8,,False,False,False,I/O Expansion Board,Electronics
+P016,7,2027-01-25,5.0,0.0,20.8,10,0.0,0,20.8,,False,False,False,I/O Expansion Board,Electronics
+P016,8,2027-02-01,5.0,0.0,15.8,10,0.0,0,15.8,,False,False,False,I/O Expansion Board,Electronics
+P016,9,2027-02-08,5.0,20.0,30.8,10,0.0,0,30.8,,False,False,False,I/O Expansion Board,Electronics
+P016,10,2027-02-15,7.0,0.0,23.7,10,0.0,0,23.7,,False,False,False,I/O Expansion Board,Electronics
+P016,11,2027-02-22,6.0,0.0,17.7,10,0.0,0,17.7,,False,False,False,I/O Expansion Board,Electronics
+P016,12,2027-03-01,6.0,0.0,11.7,10,0.0,0,11.7,,False,False,False,I/O Expansion Board,Electronics
+P017,1,2026-12-14,24.8,82.0,216.2,22,0.0,0,216.2,,False,False,False,Signal Amplifier,Electronics
+P017,2,2026-12-21,24.8,54.0,245.4,22,0.0,0,245.4,,False,False,False,Signal Amplifier,Electronics
+P017,3,2026-12-28,26.8,136.0,354.6,22,0.0,0,354.6,,False,False,False,Signal Amplifier,Electronics
+P017,4,2027-01-04,23.7,54.0,384.9,22,0.0,0,384.9,,False,False,False,Signal Amplifier,Electronics
+P017,5,2027-01-11,28.9,0.0,356.0,22,0.0,0,356.0,,False,False,False,Signal Amplifier,Electronics
+P017,6,2027-01-18,27.9,0.0,328.1,22,0.0,0,328.1,,False,False,False,Signal Amplifier,Electronics
+P017,7,2027-01-25,21.7,0.0,306.4,22,0.0,0,306.4,,False,False,False,Signal Amplifier,Electronics
+P017,8,2027-02-01,24.8,0.0,281.6,22,0.0,0,281.6,,False,False,False,Signal Amplifier,Electronics
+P017,9,2027-02-08,19.6,87.0,349.0,22,0.0,0,349.0,,False,False,False,Signal Amplifier,Electronics
+P017,10,2027-02-15,26.8,0.0,322.2,22,0.0,0,322.2,,False,False,False,Signal Amplifier,Electronics
+P017,11,2027-02-22,22.7,0.0,299.5,22,0.0,0,299.5,,False,False,False,Signal Amplifier,Electronics
+P017,12,2027-03-01,19.6,0.0,279.8,22,0.0,0,279.8,,False,False,False,Signal Amplifier,Electronics
+P018,1,2026-12-14,10.1,21.0,44.9,15,0.0,0,44.9,,False,False,False,Relay Module,Electronics
+P018,2,2026-12-21,10.1,0.0,34.7,15,0.0,0,34.7,,False,False,False,Relay Module,Electronics
+P018,3,2026-12-28,10.1,0.0,24.6,15,0.0,0,24.6,,False,False,False,Relay Module,Electronics
+P018,4,2027-01-04,12.2,0.0,12.4,15,2.6,20,32.4,-2.0,True,True,False,Relay Module,Electronics
+P018,5,2027-01-11,12.2,0.0,20.3,15,0.0,0,20.3,,False,False,False,Relay Module,Electronics
+P018,6,2027-01-18,10.1,0.0,10.1,15,4.9,20,30.1,0.0,True,True,False,Relay Module,Electronics
+P018,7,2027-01-25,10.1,0.0,20.0,15,0.0,0,20.0,,False,False,False,Relay Module,Electronics
+P018,8,2027-02-01,12.2,30.0,37.8,15,0.0,0,37.8,,False,False,False,Relay Module,Electronics
+P018,9,2027-02-08,8.1,0.0,29.7,15,0.0,0,29.7,,False,False,False,Relay Module,Electronics
+P018,10,2027-02-15,10.1,0.0,19.6,15,0.0,0,19.6,,False,False,False,Relay Module,Electronics
+P018,11,2027-02-22,12.2,0.0,7.4,15,7.6,20,27.4,5.0,False,True,False,Relay Module,Electronics
+P018,12,2027-03-01,10.1,0.0,17.3,15,0.0,0,17.3,,False,False,False,Relay Module,Electronics
+P019,1,2026-12-14,35.6,0.0,32.4,28,0.0,0,32.4,,False,False,False,Encoder Interface,Electronics
+P019,2,2026-12-21,38.5,100.0,93.9,28,0.0,0,93.9,,False,False,False,Encoder Interface,Electronics
+P019,3,2026-12-28,39.6,0.0,54.3,28,0.0,0,54.3,,False,False,False,Encoder Interface,Electronics
+P019,4,2027-01-04,34.5,0.0,19.8,28,8.2,100,119.8,-3.0,True,True,False,Encoder Interface,Electronics
+P019,5,2027-01-11,45.6,0.0,74.2,28,0.0,0,74.2,,False,False,False,Encoder Interface,Electronics
+P019,6,2027-01-18,37.6,150.0,186.6,28,0.0,0,186.6,,False,False,False,Encoder Interface,Electronics
+P019,7,2027-01-25,32.5,0.0,154.1,28,0.0,0,154.1,,False,False,False,Encoder Interface,Electronics
+P019,8,2027-02-01,36.5,0.0,117.6,28,0.0,0,117.6,,False,False,False,Encoder Interface,Electronics
+P019,9,2027-02-08,33.4,0.0,84.2,28,0.0,0,84.2,,False,False,False,Encoder Interface,Electronics
+P019,10,2027-02-15,39.6,100.0,144.6,28,0.0,0,144.6,,False,False,False,Encoder Interface,Electronics
+P019,11,2027-02-22,39.4,0.0,105.1,28,0.0,0,105.1,,False,False,False,Encoder Interface,Electronics
+P019,12,2027-03-01,35.4,0.0,69.7,28,0.0,0,69.7,,False,False,False,Encoder Interface,Electronics
+P020,1,2026-12-14,35.6,168.0,300.4,48,0.0,0,300.4,,False,False,False,Heater Controller,Electronics
+P020,2,2026-12-21,37.6,0.0,262.8,48,0.0,0,262.8,,False,False,False,Heater Controller,Electronics
+P020,3,2026-12-28,41.7,0.0,221.1,48,0.0,0,221.1,,False,False,False,Heater Controller,Electronics
+P020,4,2027-01-04,38.7,56.0,238.4,48,0.0,0,238.4,,False,False,False,Heater Controller,Electronics
+P020,5,2027-01-11,42.7,0.0,195.7,48,0.0,0,195.7,,False,False,False,Heater Controller,Electronics
+P020,6,2027-01-18,39.6,145.0,301.1,48,0.0,0,301.1,,False,False,False,Heater Controller,Electronics
+P020,7,2027-01-25,31.5,0.0,269.5,48,0.0,0,269.5,,False,False,False,Heater Controller,Electronics
+P020,8,2027-02-01,36.6,0.0,232.9,48,0.0,0,232.9,,False,False,False,Heater Controller,Electronics
+P020,9,2027-02-08,32.6,51.0,251.3,48,0.0,0,251.3,,False,False,False,Heater Controller,Electronics
+P020,10,2027-02-15,41.7,0.0,209.6,48,0.0,0,209.6,,False,False,False,Heater Controller,Electronics
+P020,11,2027-02-22,38.7,177.0,347.9,48,0.0,0,347.9,,False,False,False,Heater Controller,Electronics
+P020,12,2027-03-01,33.6,0.0,314.3,48,0.0,0,314.3,,False,False,False,Heater Controller,Electronics
+P021,1,2026-12-14,3.1,0.0,5.9,5,0.0,0,5.9,,False,False,False,Safety Interlock Board,Electronics
+P021,2,2026-12-21,3.1,0.0,2.8,5,2.2,50,52.8,-4.0,True,True,False,Safety Interlock Board,Electronics
+P021,3,2026-12-28,3.1,0.0,49.7,5,0.0,0,49.7,,False,False,False,Safety Interlock Board,Electronics
+P021,4,2027-01-04,3.1,0.0,46.5,5,0.0,0,46.5,,False,False,False,Safety Interlock Board,Electronics
+P021,5,2027-01-11,4.2,0.0,42.4,5,0.0,0,42.4,,False,False,False,Safety Interlock Board,Electronics
+P021,6,2027-01-18,2.1,0.0,40.3,5,0.0,0,40.3,,False,False,False,Safety Interlock Board,Electronics
+P021,7,2027-01-25,3.1,0.0,37.2,5,0.0,0,37.2,,False,False,False,Safety Interlock Board,Electronics
+P021,8,2027-02-01,3.1,0.0,34.1,5,0.0,0,34.1,,False,False,False,Safety Interlock Board,Electronics
+P021,9,2027-02-08,3.1,0.0,31.0,5,0.0,0,31.0,,False,False,False,Safety Interlock Board,Electronics
+P021,10,2027-02-15,3.1,0.0,27.9,5,0.0,0,27.9,,False,False,False,Safety Interlock Board,Electronics
+P021,11,2027-02-22,4.2,0.0,23.7,5,0.0,0,23.7,,False,False,False,Safety Interlock Board,Electronics
+P021,12,2027-03-01,4.2,0.0,19.5,5,0.0,0,19.5,,False,False,False,Safety Interlock Board,Electronics
+P022,1,2026-12-14,6.2,0.0,46.8,9,0.0,0,46.8,,False,False,False,Communication Gateway,Electronics
+P022,2,2026-12-21,5.1,0.0,41.7,9,0.0,0,41.7,,False,False,False,Communication Gateway,Electronics
+P022,3,2026-12-28,7.2,25.0,59.5,9,0.0,0,59.5,,False,False,False,Communication Gateway,Electronics
+P022,4,2027-01-04,7.2,0.0,52.3,9,0.0,0,52.3,,False,False,False,Communication Gateway,Electronics
+P022,5,2027-01-11,6.2,0.0,46.2,9,0.0,0,46.2,,False,False,False,Communication Gateway,Electronics
+P022,6,2027-01-18,5.1,0.0,41.1,9,0.0,0,41.1,,False,False,False,Communication Gateway,Electronics
+P022,7,2027-01-25,5.1,0.0,35.9,9,0.0,0,35.9,,False,False,False,Communication Gateway,Electronics
+P022,8,2027-02-01,5.1,0.0,30.8,9,0.0,0,30.8,,False,False,False,Communication Gateway,Electronics
+P022,9,2027-02-08,5.1,0.0,25.7,9,0.0,0,25.7,,False,False,False,Communication Gateway,Electronics
+P022,10,2027-02-15,7.2,25.0,43.5,9,0.0,0,43.5,,False,False,False,Communication Gateway,Electronics
+P022,11,2027-02-22,6.2,0.0,37.3,9,0.0,0,37.3,,False,False,False,Communication Gateway,Electronics
+P022,12,2027-03-01,6.2,0.0,31.2,9,0.0,0,31.2,,False,False,False,Communication Gateway,Electronics
+P023,1,2026-12-14,6.1,0.0,29.9,7,0.0,0,29.9,,False,False,False,Pressure Transducer,Sensors
+P023,2,2026-12-21,6.1,0.0,23.9,7,0.0,0,23.9,,False,False,False,Pressure Transducer,Sensors
+P023,3,2026-12-28,6.1,20.0,37.8,7,0.0,0,37.8,,False,False,False,Pressure Transducer,Sensors
+P023,4,2027-01-04,6.1,0.0,31.8,7,0.0,0,31.8,,False,False,False,Pressure Transducer,Sensors
+P023,5,2027-01-11,8.1,0.0,23.7,7,0.0,0,23.7,,False,False,False,Pressure Transducer,Sensors
+P023,6,2027-01-18,4.0,0.0,19.7,7,0.0,0,19.7,,False,False,False,Pressure Transducer,Sensors
+P023,7,2027-01-25,6.1,0.0,13.6,7,0.0,0,13.6,,False,False,False,Pressure Transducer,Sensors
+P023,8,2027-02-01,6.1,0.0,7.6,7,0.0,0,7.6,,False,False,False,Pressure Transducer,Sensors
+P023,9,2027-02-08,6.1,0.0,1.5,7,5.5,20,21.5,3.0,False,True,False,Pressure Transducer,Sensors
+P023,10,2027-02-15,6.1,0.0,15.5,7,0.0,0,15.5,,False,False,False,Pressure Transducer,Sensors
+P023,11,2027-02-22,8.1,21.0,28.4,7,0.0,0,28.4,,False,False,False,Pressure Transducer,Sensors
+P023,12,2027-03-01,8.1,0.0,20.4,7,0.0,0,20.4,,False,False,False,Pressure Transducer,Sensors
+P024,1,2026-12-14,4.1,20.0,27.9,10,0.0,0,27.9,,False,False,False,Temperature Sensor RTD,Sensors
+P024,2,2026-12-21,7.2,0.0,20.7,10,0.0,0,20.7,,False,False,False,Temperature Sensor RTD,Sensors
+P024,3,2026-12-28,6.2,0.0,14.6,10,0.0,0,14.6,,False,False,False,Temperature Sensor RTD,Sensors
+P024,4,2027-01-04,5.1,0.0,9.4,10,0.6,5,14.4,-2.0,True,True,False,Temperature Sensor RTD,Sensors
+P024,5,2027-01-11,7.2,0.0,7.3,10,2.7,5,12.3,-1.0,True,True,False,Temperature Sensor RTD,Sensors
+P024,6,2027-01-18,7.2,0.0,5.1,10,4.9,5,10.1,0.0,True,True,False,Temperature Sensor RTD,Sensors
+P024,7,2027-01-25,4.1,0.0,6.0,10,4.0,5,11.0,1.0,False,True,False,Temperature Sensor RTD,Sensors
+P024,8,2027-02-01,6.2,0.0,4.8,10,5.2,10,14.8,2.0,False,True,False,Temperature Sensor RTD,Sensors
+P024,9,2027-02-08,6.2,0.0,8.7,10,1.3,5,13.7,3.0,False,True,False,Temperature Sensor RTD,Sensors
+P024,10,2027-02-15,6.2,0.0,7.5,10,2.5,5,12.5,4.0,False,True,False,Temperature Sensor RTD,Sensors
+P024,11,2027-02-22,7.2,25.0,30.3,10,0.0,0,30.3,,False,False,False,Temperature Sensor RTD,Sensors
+P024,12,2027-03-01,5.1,0.0,25.2,10,0.0,0,25.2,,False,False,False,Temperature Sensor RTD,Sensors
+P025,1,2026-12-14,28.7,0.0,1.3,12,10.7,15,16.3,-3.0,True,True,False,Flow Sensor,Sensors
+P025,2,2026-12-21,27.6,70.0,58.6,12,0.0,0,58.6,,False,False,False,Flow Sensor,Sensors
+P025,3,2026-12-28,34.9,120.0,143.7,12,0.0,0,143.7,,False,False,False,Flow Sensor,Sensors
+P025,4,2027-01-04,33.9,0.0,109.9,12,0.0,0,109.9,,False,False,False,Flow Sensor,Sensors
+P025,5,2027-01-11,31.8,140.0,218.1,12,0.0,0,218.1,,False,False,False,Flow Sensor,Sensors
+P025,6,2027-01-18,27.6,35.0,225.5,12,0.0,0,225.5,,False,False,False,Flow Sensor,Sensors
+P025,7,2027-01-25,24.6,0.0,200.8,12,0.0,0,200.8,,False,False,False,Flow Sensor,Sensors
+P025,8,2027-02-01,26.6,0.0,174.2,12,0.0,0,174.2,,False,False,False,Flow Sensor,Sensors
+P025,9,2027-02-08,26.6,0.0,147.6,12,0.0,0,147.6,,False,False,False,Flow Sensor,Sensors
+P025,10,2027-02-15,34.9,0.0,112.7,12,0.0,0,112.7,,False,False,False,Flow Sensor,Sensors
+P025,11,2027-02-22,31.8,0.0,80.9,12,0.0,0,80.9,,False,False,False,Flow Sensor,Sensors
+P025,12,2027-03-01,29.7,0.0,51.2,12,0.0,0,51.2,,False,False,False,Flow Sensor,Sensors
+P026,1,2026-12-14,46.3,218.0,302.7,64,0.0,0,302.7,,False,False,False,Proximity Sensor,Sensors
+P026,2,2026-12-21,47.3,259.0,514.4,64,0.0,0,514.4,,False,False,False,Proximity Sensor,Sensors
+P026,3,2026-12-28,50.4,0.0,464.0,64,0.0,0,464.0,,False,False,False,Proximity Sensor,Sensors
+P026,4,2027-01-04,53.5,147.0,557.5,64,0.0,0,557.5,,False,False,False,Proximity Sensor,Sensors
+P026,5,2027-01-11,56.5,0.0,501.0,64,0.0,0,501.0,,False,False,False,Proximity Sensor,Sensors
+P026,6,2027-01-18,44.3,190.0,646.7,64,0.0,0,646.7,,False,False,False,Proximity Sensor,Sensors
+P026,7,2027-01-25,44.2,0.0,602.5,64,0.0,0,602.5,,False,False,False,Proximity Sensor,Sensors
+P026,8,2027-02-01,50.4,0.0,552.1,64,0.0,0,552.1,,False,False,False,Proximity Sensor,Sensors
+P026,9,2027-02-08,42.1,0.0,510.0,64,0.0,0,510.0,,False,False,False,Proximity Sensor,Sensors
+P026,10,2027-02-15,50.4,0.0,459.6,64,0.0,0,459.6,,False,False,False,Proximity Sensor,Sensors
+P026,11,2027-02-22,56.5,0.0,403.1,64,0.0,0,403.1,,False,False,False,Proximity Sensor,Sensors
+P026,12,2027-03-01,50.3,0.0,352.8,64,0.0,0,352.8,,False,False,False,Proximity Sensor,Sensors
+P027,1,2026-12-14,12.0,0.0,28.0,22,0.0,0,28.0,,False,False,False,Vacuum Gauge Sensor,Sensors
+P027,2,2026-12-21,14.0,0.0,14.0,22,8.0,20,34.0,-3.0,True,True,False,Vacuum Gauge Sensor,Sensors
+P027,3,2026-12-28,20.0,0.0,13.9,22,8.1,20,33.9,-2.0,True,True,False,Vacuum Gauge Sensor,Sensors
+P027,4,2027-01-04,12.0,0.0,21.9,22,0.1,20,41.9,-1.0,True,True,False,Vacuum Gauge Sensor,Sensors
+P027,5,2027-01-11,14.0,0.0,27.9,22,0.0,0,27.9,,False,False,False,Vacuum Gauge Sensor,Sensors
+P027,6,2027-01-18,12.0,0.0,15.9,22,6.1,20,35.9,1.0,False,True,False,Vacuum Gauge Sensor,Sensors
+P027,7,2027-01-25,12.0,0.0,23.9,22,0.0,0,23.9,,False,False,False,Vacuum Gauge Sensor,Sensors
+P027,8,2027-02-01,14.0,20.0,29.8,22,0.0,0,29.8,,False,False,False,Vacuum Gauge Sensor,Sensors
+P027,9,2027-02-08,14.0,0.0,15.8,22,6.2,20,35.8,4.0,False,True,False,Vacuum Gauge Sensor,Sensors
+P027,10,2027-02-15,16.0,30.0,49.8,22,0.0,0,49.8,,False,False,False,Vacuum Gauge Sensor,Sensors
+P027,11,2027-02-22,16.0,0.0,33.8,22,0.0,0,33.8,,False,False,False,Vacuum Gauge Sensor,Sensors
+P027,12,2027-03-01,20.0,0.0,13.7,22,8.3,20,33.7,7.0,False,True,False,Vacuum Gauge Sensor,Sensors
+P028,1,2026-12-14,29.5,50.0,82.5,39,0.0,0,82.5,,False,False,False,Position Encoder,Sensors
+P028,2,2026-12-21,25.4,0.0,57.1,39,0.0,0,57.1,,False,False,False,Position Encoder,Sensors
+P028,3,2026-12-28,33.6,50.0,73.5,39,0.0,0,73.5,,False,False,False,Position Encoder,Sensors
+P028,4,2027-01-04,34.6,0.0,38.9,39,0.1,50,88.9,0.0,True,True,False,Position Encoder,Sensors
+P028,5,2027-01-11,30.5,0.0,58.4,39,0.0,0,58.4,,False,False,False,Position Encoder,Sensors
+P028,6,2027-01-18,25.4,150.0,183.0,39,0.0,0,183.0,,False,False,False,Position Encoder,Sensors
+P028,7,2027-01-25,25.4,0.0,157.5,39,0.0,0,157.5,,False,False,False,Position Encoder,Sensors
+P028,8,2027-02-01,26.4,0.0,131.1,39,0.0,0,131.1,,False,False,False,Position Encoder,Sensors
+P028,9,2027-02-08,24.4,0.0,106.7,39,0.0,0,106.7,,False,False,False,Position Encoder,Sensors
+P028,10,2027-02-15,33.6,0.0,73.1,39,0.0,0,73.1,,False,False,False,Position Encoder,Sensors
+P028,11,2027-02-22,30.5,0.0,42.6,39,0.0,0,42.6,,False,False,False,Position Encoder,Sensors
+P028,12,2027-03-01,29.5,0.0,13.1,39,25.9,50,63.1,8.0,False,True,False,Position Encoder,Sensors
+P029,1,2026-12-14,28.5,0.0,80.5,14,0.0,0,80.5,,False,False,False,Humidity Sensor,Sensors
+P029,2,2026-12-21,27.5,0.0,53.0,14,0.0,0,53.0,,False,False,False,Humidity Sensor,Sensors
+P029,3,2026-12-28,34.7,0.0,18.3,14,0.0,0,18.3,,False,False,False,Humidity Sensor,Sensors
+P029,4,2027-01-04,32.6,0.0,-14.3,14,28.3,50,35.7,-2.0,True,True,True,Humidity Sensor,Sensors
+P029,5,2027-01-11,31.6,0.0,4.1,14,9.9,50,54.1,-1.0,True,True,False,Humidity Sensor,Sensors
+P029,6,2027-01-18,26.5,50.0,77.6,14,0.0,0,77.6,,False,False,False,Humidity Sensor,Sensors
+P029,7,2027-01-25,26.5,0.0,51.1,14,0.0,0,51.1,,False,False,False,Humidity Sensor,Sensors
+P029,8,2027-02-01,29.6,0.0,21.6,14,0.0,0,21.6,,False,False,False,Humidity Sensor,Sensors
+P029,9,2027-02-08,25.5,0.0,-3.9,14,17.9,50,46.1,3.0,False,True,True,Humidity Sensor,Sensors
+P029,10,2027-02-15,32.6,0.0,13.5,14,0.5,50,63.5,4.0,False,True,False,Humidity Sensor,Sensors
+P029,11,2027-02-22,32.6,0.0,30.9,14,0.0,0,30.9,,False,False,False,Humidity Sensor,Sensors
+P029,12,2027-03-01,32.6,0.0,-1.8,14,15.8,50,48.2,6.0,False,True,True,Humidity Sensor,Sensors
+P030,1,2026-12-14,22.2,40.0,134.8,11,0.0,0,134.8,,False,False,False,Current Sensor,Sensors
+P030,2,2026-12-21,22.2,0.0,112.6,11,0.0,0,112.6,,False,False,False,Current Sensor,Sensors
+P030,3,2026-12-28,22.2,0.0,90.3,11,0.0,0,90.3,,False,False,False,Current Sensor,Sensors
+P030,4,2027-01-04,24.2,0.0,66.1,11,0.0,0,66.1,,False,False,False,Current Sensor,Sensors
+P030,5,2027-01-11,28.3,0.0,37.8,11,0.0,0,37.8,,False,False,False,Current Sensor,Sensors
+P030,6,2027-01-18,18.2,0.0,19.7,11,0.0,0,19.7,,False,False,False,Current Sensor,Sensors
+P030,7,2027-01-25,22.2,0.0,-2.6,11,13.6,20,17.4,2.0,False,True,True,Current Sensor,Sensors
+P030,8,2027-02-01,24.2,0.0,-6.8,11,17.8,20,13.2,3.0,False,True,True,Current Sensor,Sensors
+P030,9,2027-02-08,20.2,0.0,-7.0,11,18.0,20,13.0,4.0,False,True,True,Current Sensor,Sensors
+P030,10,2027-02-15,22.2,41.0,31.8,11,0.0,0,31.8,,False,False,False,Current Sensor,Sensors
+P030,11,2027-02-22,28.3,0.0,3.5,11,7.5,20,23.5,6.0,False,True,False,Current Sensor,Sensors
+P030,12,2027-03-01,26.3,0.0,-2.8,11,13.8,20,17.2,7.0,False,True,True,Current Sensor,Sensors
+P031,1,2026-12-14,20.6,0.0,99.4,11,0.0,0,99.4,,False,False,False,Optical Limit Sensor,Sensors
+P031,2,2026-12-21,26.8,59.0,131.6,11,0.0,0,131.6,,False,False,False,Optical Limit Sensor,Sensors
+P031,3,2026-12-28,24.7,0.0,106.9,11,0.0,0,106.9,,False,False,False,Optical Limit Sensor,Sensors
+P031,4,2027-01-04,22.7,0.0,84.2,11,0.0,0,84.2,,False,False,False,Optical Limit Sensor,Sensors
+P031,5,2027-01-11,30.9,47.0,100.3,11,0.0,0,100.3,,False,False,False,Optical Limit Sensor,Sensors
+P031,6,2027-01-18,22.7,0.0,77.6,11,0.0,0,77.6,,False,False,False,Optical Limit Sensor,Sensors
+P031,7,2027-01-25,20.6,28.0,85.1,11,0.0,0,85.1,,False,False,False,Optical Limit Sensor,Sensors
+P031,8,2027-02-01,24.7,0.0,60.3,11,0.0,0,60.3,,False,False,False,Optical Limit Sensor,Sensors
+P031,9,2027-02-08,24.7,0.0,35.6,11,0.0,0,35.6,,False,False,False,Optical Limit Sensor,Sensors
+P031,10,2027-02-15,24.7,0.0,10.9,11,0.1,1,11.9,5.0,False,True,False,Optical Limit Sensor,Sensors
+P031,11,2027-02-22,30.9,0.0,-19.0,11,30.0,31,12.0,6.0,False,True,True,Optical Limit Sensor,Sensors
+P031,12,2027-03-01,26.8,0.0,-14.8,11,25.8,26,11.2,7.0,False,True,True,Optical Limit Sensor,Sensors
+P032,1,2026-12-14,5.1,0.0,18.9,6,0.0,0,18.9,,False,False,False,Level Sensor,Sensors
+P032,2,2026-12-21,4.1,0.0,14.8,6,0.0,0,14.8,,False,False,False,Level Sensor,Sensors
+P032,3,2026-12-28,5.1,0.0,9.8,6,0.0,0,9.8,,False,False,False,Level Sensor,Sensors
+P032,4,2027-01-04,4.1,50.0,55.7,6,0.0,0,55.7,,False,False,False,Level Sensor,Sensors
+P032,5,2027-01-11,5.1,0.0,50.6,6,0.0,0,50.6,,False,False,False,Level Sensor,Sensors
+P032,6,2027-01-18,5.1,0.0,45.5,6,0.0,0,45.5,,False,False,False,Level Sensor,Sensors
+P032,7,2027-01-25,4.1,50.0,91.5,6,0.0,0,91.5,,False,False,False,Level Sensor,Sensors
+P032,8,2027-02-01,4.1,0.0,87.4,6,0.0,0,87.4,,False,False,False,Level Sensor,Sensors
+P032,9,2027-02-08,3.1,0.0,84.3,6,0.0,0,84.3,,False,False,False,Level Sensor,Sensors
+P032,10,2027-02-15,5.1,50.0,129.3,6,0.0,0,129.3,,False,False,False,Level Sensor,Sensors
+P032,11,2027-02-22,3.1,0.0,126.2,6,0.0,0,126.2,,False,False,False,Level Sensor,Sensors
+P032,12,2027-03-01,3.1,0.0,123.2,6,0.0,0,123.2,,False,False,False,Level Sensor,Sensors
+P033,1,2026-12-14,6.1,0.0,10.9,4,0.0,0,10.9,,False,False,False,Solenoid Valve,Pneumatics
+P033,2,2026-12-21,5.1,0.0,5.7,4,0.0,0,5.7,,False,False,False,Solenoid Valve,Pneumatics
+P033,3,2026-12-28,7.2,0.0,-1.4,4,5.4,20,18.6,1.0,False,True,True,Solenoid Valve,Pneumatics
+P033,4,2027-01-04,7.2,0.0,11.4,4,0.0,0,11.4,,False,False,False,Solenoid Valve,Pneumatics
+P033,5,2027-01-11,6.1,0.0,5.3,4,0.0,0,5.3,,False,False,False,Solenoid Valve,Pneumatics
+P033,6,2027-01-18,5.1,0.0,0.1,4,3.9,20,20.1,4.0,False,True,False,Solenoid Valve,Pneumatics
+P033,7,2027-01-25,5.1,0.0,15.0,4,0.0,0,15.0,,False,False,False,Solenoid Valve,Pneumatics
+P033,8,2027-02-01,5.1,20.0,29.9,4,0.0,0,29.9,,False,False,False,Solenoid Valve,Pneumatics
+P033,9,2027-02-08,5.1,0.0,24.8,4,0.0,0,24.8,,False,False,False,Solenoid Valve,Pneumatics
+P033,10,2027-02-15,7.2,0.0,17.6,4,0.0,0,17.6,,False,False,False,Solenoid Valve,Pneumatics
+P033,11,2027-02-22,6.1,0.0,11.5,4,0.0,0,11.5,,False,False,False,Solenoid Valve,Pneumatics
+P033,12,2027-03-01,6.1,0.0,5.3,4,0.0,0,5.3,,False,False,False,Solenoid Valve,Pneumatics
+P034,1,2026-12-14,18.3,38.0,109.7,13,0.0,0,109.7,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,2,2026-12-21,21.3,54.0,142.4,13,0.0,0,142.4,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,3,2026-12-28,30.4,0.0,112.0,13,0.0,0,112.0,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,4,2027-01-04,18.3,0.0,93.7,13,0.0,0,93.7,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,5,2027-01-11,21.3,0.0,72.4,13,0.0,0,72.4,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,6,2027-01-18,18.3,0.0,54.1,13,0.0,0,54.1,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,7,2027-01-25,18.3,0.0,35.9,13,0.0,0,35.9,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,8,2027-02-01,21.3,0.0,14.5,13,0.0,0,14.5,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,9,2027-02-08,21.3,78.0,71.2,13,0.0,0,71.2,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,10,2027-02-15,24.4,0.0,46.9,13,0.0,0,46.9,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,11,2027-02-22,24.4,0.0,22.5,13,0.0,0,22.5,,False,False,False,Pneumatic Cylinder,Pneumatics
+P034,12,2027-03-01,30.4,0.0,-7.9,13,20.9,21,13.1,9.0,False,True,True,Pneumatic Cylinder,Pneumatics
+P035,1,2026-12-14,11.3,17.0,21.7,10,0.0,0,21.7,,False,False,False,Pressure Regulator,Pneumatics
+P035,2,2026-12-21,9.3,60.0,72.4,10,0.0,0,72.4,,False,False,False,Pressure Regulator,Pneumatics
+P035,3,2026-12-28,12.4,0.0,60.0,10,0.0,0,60.0,,False,False,False,Pressure Regulator,Pneumatics
+P035,4,2027-01-04,11.3,0.0,48.7,10,0.0,0,48.7,,False,False,False,Pressure Regulator,Pneumatics
+P035,5,2027-01-11,11.3,0.0,37.4,10,0.0,0,37.4,,False,False,False,Pressure Regulator,Pneumatics
+P035,6,2027-01-18,10.3,0.0,27.1,10,0.0,0,27.1,,False,False,False,Pressure Regulator,Pneumatics
+P035,7,2027-01-25,9.3,0.0,17.8,10,0.0,0,17.8,,False,False,False,Pressure Regulator,Pneumatics
+P035,8,2027-02-01,9.3,0.0,8.5,10,1.5,5,13.5,4.0,False,True,False,Pressure Regulator,Pneumatics
+P035,9,2027-02-08,8.2,0.0,5.3,10,4.7,5,10.3,5.0,False,True,False,Pressure Regulator,Pneumatics
+P035,10,2027-02-15,12.4,0.0,-2.0,10,12.0,15,13.0,6.0,False,True,True,Pressure Regulator,Pneumatics
+P035,11,2027-02-22,9.3,0.0,3.7,10,6.3,10,13.7,7.0,False,True,False,Pressure Regulator,Pneumatics
+P035,12,2027-03-01,9.3,0.0,4.5,10,5.5,10,14.5,8.0,False,True,False,Pressure Regulator,Pneumatics
+P036,1,2026-12-14,5.1,0.0,2.9,4,1.1,50,52.9,-2.0,True,True,False,Flow Control Valve,Pneumatics
+P036,2,2026-12-21,5.1,0.0,47.9,4,0.0,0,47.9,,False,False,False,Flow Control Valve,Pneumatics
+P036,3,2026-12-28,5.1,0.0,42.8,4,0.0,0,42.8,,False,False,False,Flow Control Valve,Pneumatics
+P036,4,2027-01-04,6.1,0.0,36.7,4,0.0,0,36.7,,False,False,False,Flow Control Valve,Pneumatics
+P036,5,2027-01-11,6.1,50.0,80.6,4,0.0,0,80.6,,False,False,False,Flow Control Valve,Pneumatics
+P036,6,2027-01-18,5.1,50.0,125.6,4,0.0,0,125.6,,False,False,False,Flow Control Valve,Pneumatics
+P036,7,2027-01-25,5.1,0.0,120.5,4,0.0,0,120.5,,False,False,False,Flow Control Valve,Pneumatics
+P036,8,2027-02-01,6.1,0.0,114.4,4,0.0,0,114.4,,False,False,False,Flow Control Valve,Pneumatics
+P036,9,2027-02-08,4.1,0.0,110.4,4,0.0,0,110.4,,False,False,False,Flow Control Valve,Pneumatics
+P036,10,2027-02-15,5.1,0.0,105.3,4,0.0,0,105.3,,False,False,False,Flow Control Valve,Pneumatics
+P036,11,2027-02-22,6.1,0.0,99.2,4,0.0,0,99.2,,False,False,False,Flow Control Valve,Pneumatics
+P036,12,2027-03-01,5.1,0.0,94.2,4,0.0,0,94.2,,False,False,False,Flow Control Valve,Pneumatics
+P037,1,2026-12-14,6.1,100.0,119.9,7,0.0,0,119.9,,False,False,False,Air Filter Regulator,Pneumatics
+P037,2,2026-12-21,5.1,0.0,114.8,7,0.0,0,114.8,,False,False,False,Air Filter Regulator,Pneumatics
+P037,3,2026-12-28,7.2,0.0,107.6,7,0.0,0,107.6,,False,False,False,Air Filter Regulator,Pneumatics
+P037,4,2027-01-04,7.2,0.0,100.5,7,0.0,0,100.5,,False,False,False,Air Filter Regulator,Pneumatics
+P037,5,2027-01-11,6.1,0.0,94.3,7,0.0,0,94.3,,False,False,False,Air Filter Regulator,Pneumatics
+P037,6,2027-01-18,5.1,0.0,89.2,7,0.0,0,89.2,,False,False,False,Air Filter Regulator,Pneumatics
+P037,7,2027-01-25,5.1,0.0,84.1,7,0.0,0,84.1,,False,False,False,Air Filter Regulator,Pneumatics
+P037,8,2027-02-01,5.1,0.0,79.0,7,0.0,0,79.0,,False,False,False,Air Filter Regulator,Pneumatics
+P037,9,2027-02-08,5.1,0.0,73.9,7,0.0,0,73.9,,False,False,False,Air Filter Regulator,Pneumatics
+P037,10,2027-02-15,7.2,0.0,66.7,7,0.0,0,66.7,,False,False,False,Air Filter Regulator,Pneumatics
+P037,11,2027-02-22,6.1,0.0,60.6,7,0.0,0,60.6,,False,False,False,Air Filter Regulator,Pneumatics
+P037,12,2027-03-01,6.1,0.0,54.5,7,0.0,0,54.5,,False,False,False,Air Filter Regulator,Pneumatics
+P038,1,2026-12-14,13.5,0.0,17.5,12,0.0,0,17.5,,False,False,False,Vacuum Ejector,Pneumatics
+P038,2,2026-12-21,19.7,69.0,66.8,12,0.0,0,66.8,,False,False,False,Vacuum Ejector,Pneumatics
+P038,3,2026-12-28,17.6,49.0,98.1,12,0.0,0,98.1,,False,False,False,Vacuum Ejector,Pneumatics
+P038,4,2027-01-04,16.6,0.0,81.5,12,0.0,0,81.5,,False,False,False,Vacuum Ejector,Pneumatics
+P038,5,2027-01-11,20.8,0.0,60.8,12,0.0,0,60.8,,False,False,False,Vacuum Ejector,Pneumatics
+P038,6,2027-01-18,19.7,0.0,41.1,12,0.0,0,41.1,,False,False,False,Vacuum Ejector,Pneumatics
+P038,7,2027-01-25,13.5,42.0,69.6,12,0.0,0,69.6,,False,False,False,Vacuum Ejector,Pneumatics
+P038,8,2027-02-01,18.7,0.0,50.9,12,0.0,0,50.9,,False,False,False,Vacuum Ejector,Pneumatics
+P038,9,2027-02-08,16.6,0.0,34.3,12,0.0,0,34.3,,False,False,False,Vacuum Ejector,Pneumatics
+P038,10,2027-02-15,17.6,49.0,65.6,12,0.0,0,65.6,,False,False,False,Vacuum Ejector,Pneumatics
+P038,11,2027-02-22,20.8,0.0,44.9,12,0.0,0,44.9,,False,False,False,Vacuum Ejector,Pneumatics
+P038,12,2027-03-01,15.6,0.0,29.3,12,0.0,0,29.3,,False,False,False,Vacuum Ejector,Pneumatics
+P039,1,2026-12-14,6.1,11.0,40.9,5,0.0,0,40.9,,False,False,False,Check Valve,Pneumatics
+P039,2,2026-12-21,7.1,0.0,33.8,5,0.0,0,33.8,,False,False,False,Check Valve,Pneumatics
+P039,3,2026-12-28,10.1,0.0,23.7,5,0.0,0,23.7,,False,False,False,Check Valve,Pneumatics
+P039,4,2027-01-04,6.1,20.0,37.6,5,0.0,0,37.6,,False,False,False,Check Valve,Pneumatics
+P039,5,2027-01-11,7.1,0.0,30.5,5,0.0,0,30.5,,False,False,False,Check Valve,Pneumatics
+P039,6,2027-01-18,6.1,0.0,24.4,5,0.0,0,24.4,,False,False,False,Check Valve,Pneumatics
+P039,7,2027-01-25,6.1,0.0,18.3,5,0.0,0,18.3,,False,False,False,Check Valve,Pneumatics
+P039,8,2027-02-01,7.1,0.0,11.2,5,0.0,0,11.2,,False,False,False,Check Valve,Pneumatics
+P039,9,2027-02-08,7.1,0.0,4.1,5,0.9,20,24.1,6.0,False,True,False,Check Valve,Pneumatics
+P039,10,2027-02-15,8.1,0.0,16.0,5,0.0,0,16.0,,False,False,False,Check Valve,Pneumatics
+P039,11,2027-02-22,8.1,20.0,27.9,5,0.0,0,27.9,,False,False,False,Check Valve,Pneumatics
+P039,12,2027-03-01,10.1,0.0,17.7,5,0.0,0,17.7,,False,False,False,Check Valve,Pneumatics
+P040,1,2026-12-14,32.3,74.0,243.7,47,0.0,0,243.7,,False,False,False,Fitting Manifold,Pneumatics
+P040,2,2026-12-21,40.5,0.0,203.1,47,0.0,0,203.1,,False,False,False,Fitting Manifold,Pneumatics
+P040,3,2026-12-28,49.5,80.0,233.6,47,0.0,0,233.6,,False,False,False,Fitting Manifold,Pneumatics
+P040,4,2027-01-04,35.4,0.0,198.2,47,0.0,0,198.2,,False,False,False,Fitting Manifold,Pneumatics
+P040,5,2027-01-11,41.5,110.0,266.7,47,0.0,0,266.7,,False,False,False,Fitting Manifold,Pneumatics
+P040,6,2027-01-18,37.5,0.0,229.2,47,0.0,0,229.2,,False,False,False,Fitting Manifold,Pneumatics
+P040,7,2027-01-25,31.3,0.0,197.8,47,0.0,0,197.8,,False,False,False,Fitting Manifold,Pneumatics
+P040,8,2027-02-01,38.5,0.0,159.4,47,0.0,0,159.4,,False,False,False,Fitting Manifold,Pneumatics
+P040,9,2027-02-08,38.5,0.0,120.9,47,0.0,0,120.9,,False,False,False,Fitting Manifold,Pneumatics
+P040,10,2027-02-15,43.5,0.0,77.4,47,0.0,0,77.4,,False,False,False,Fitting Manifold,Pneumatics
+P040,11,2027-02-22,44.5,0.0,32.8,47,14.2,50,82.8,5.0,False,True,False,Fitting Manifold,Pneumatics
+P040,12,2027-03-01,46.5,0.0,36.4,47,10.6,50,86.4,6.0,False,True,False,Fitting Manifold,Pneumatics
+P041,1,2026-12-14,36.0,202.0,344.0,68,0.0,0,344.0,,False,False,False,Proportional Valve,Pneumatics
+P041,2,2026-12-21,39.1,50.0,354.8,68,0.0,0,354.8,,False,False,False,Proportional Valve,Pneumatics
+P041,3,2026-12-28,53.5,0.0,301.3,68,0.0,0,301.3,,False,False,False,Proportional Valve,Pneumatics
+P041,4,2027-01-04,38.1,0.0,263.2,68,0.0,0,263.2,,False,False,False,Proportional Valve,Pneumatics
+P041,5,2027-01-11,41.2,0.0,222.1,68,0.0,0,222.1,,False,False,False,Proportional Valve,Pneumatics
+P041,6,2027-01-18,35.0,0.0,187.0,68,0.0,0,187.0,,False,False,False,Proportional Valve,Pneumatics
+P041,7,2027-01-25,35.0,0.0,152.0,68,0.0,0,152.0,,False,False,False,Proportional Valve,Pneumatics
+P041,8,2027-02-01,40.2,0.0,111.9,68,0.0,0,111.9,,False,False,False,Proportional Valve,Pneumatics
+P041,9,2027-02-08,38.1,0.0,73.8,68,0.0,0,73.8,,False,False,False,Proportional Valve,Pneumatics
+P041,10,2027-02-15,45.3,0.0,28.5,68,39.5,50,78.5,4.0,False,True,False,Proportional Valve,Pneumatics
+P041,11,2027-02-22,45.3,175.0,208.2,68,0.0,0,208.2,,False,False,False,Proportional Valve,Pneumatics
+P041,12,2027-03-01,52.5,0.0,155.7,68,0.0,0,155.7,,False,False,False,Proportional Valve,Pneumatics
+P042,1,2026-12-14,45.5,0.0,519.5,60,0.0,0,519.5,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,2,2026-12-21,47.5,135.0,607.1,60,0.0,0,607.1,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,3,2026-12-28,62.6,0.0,544.5,60,0.0,0,544.5,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,4,2027-01-04,47.5,0.0,497.0,60,0.0,0,497.0,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,5,2027-01-11,51.5,0.0,445.5,60,0.0,0,445.5,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,6,2027-01-18,44.5,0.0,401.0,60,0.0,0,401.0,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,7,2027-01-25,43.4,0.0,357.6,60,0.0,0,357.6,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,8,2027-02-01,49.5,0.0,308.1,60,0.0,0,308.1,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,9,2027-02-08,44.4,0.0,263.7,60,0.0,0,263.7,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,10,2027-02-15,54.5,0.0,209.1,60,0.0,0,209.1,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,11,2027-02-22,53.5,0.0,155.7,60,0.0,0,155.7,,False,False,False,Quick Exhaust Valve,Pneumatics
+P042,12,2027-03-01,59.5,0.0,96.1,60,0.0,0,96.1,,False,False,False,Quick Exhaust Valve,Pneumatics
+P043,1,2026-12-14,24.3,29.0,40.7,35,0.0,0,40.7,,False,False,False,Motor Power Cable,Cables & Harness
+P043,2,2026-12-21,25.3,0.0,15.4,35,19.6,50,65.4,-1.0,True,True,False,Motor Power Cable,Cables & Harness
+P043,3,2026-12-28,26.3,0.0,39.1,35,0.0,0,39.1,,False,False,False,Motor Power Cable,Cables & Harness
+P043,4,2027-01-04,25.4,0.0,13.7,35,21.3,50,63.7,1.0,False,True,False,Motor Power Cable,Cables & Harness
+P043,5,2027-01-11,29.4,50.0,84.3,35,0.0,0,84.3,,False,False,False,Motor Power Cable,Cables & Harness
+P043,6,2027-01-18,27.3,0.0,57.0,35,0.0,0,57.0,,False,False,False,Motor Power Cable,Cables & Harness
+P043,7,2027-01-25,22.3,200.0,234.7,35,0.0,0,234.7,,False,False,False,Motor Power Cable,Cables & Harness
+P043,8,2027-02-01,26.4,0.0,208.3,35,0.0,0,208.3,,False,False,False,Motor Power Cable,Cables & Harness
+P043,9,2027-02-08,20.3,0.0,188.1,35,0.0,0,188.1,,False,False,False,Motor Power Cable,Cables & Harness
+P043,10,2027-02-15,26.3,0.0,161.8,35,0.0,0,161.8,,False,False,False,Motor Power Cable,Cables & Harness
+P043,11,2027-02-22,25.4,0.0,136.4,35,0.0,0,136.4,,False,False,False,Motor Power Cable,Cables & Harness
+P043,12,2027-03-01,21.3,0.0,115.1,35,0.0,0,115.1,,False,False,False,Motor Power Cable,Cables & Harness
+P044,1,2026-12-14,12.2,0.0,95.8,18,0.0,0,95.8,,False,False,False,Sensor Harness,Cables & Harness
+P044,2,2026-12-21,12.2,0.0,83.6,18,0.0,0,83.6,,False,False,False,Sensor Harness,Cables & Harness
+P044,3,2026-12-28,17.3,0.0,66.3,18,0.0,0,66.3,,False,False,False,Sensor Harness,Cables & Harness
+P044,4,2027-01-04,13.2,0.0,53.1,18,0.0,0,53.1,,False,False,False,Sensor Harness,Cables & Harness
+P044,5,2027-01-11,13.2,0.0,39.8,18,0.0,0,39.8,,False,False,False,Sensor Harness,Cables & Harness
+P044,6,2027-01-18,11.2,0.0,28.6,18,0.0,0,28.6,,False,False,False,Sensor Harness,Cables & Harness
+P044,7,2027-01-25,11.2,0.0,17.4,18,0.6,25,42.4,4.0,False,True,False,Sensor Harness,Cables & Harness
+P044,8,2027-02-01,12.2,0.0,30.2,18,0.0,0,30.2,,False,False,False,Sensor Harness,Cables & Harness
+P044,9,2027-02-08,12.2,0.0,18.0,18,0.0,0,18.0,,False,False,False,Sensor Harness,Cables & Harness
+P044,10,2027-02-15,15.3,0.0,2.8,18,15.2,25,27.8,7.0,False,True,False,Sensor Harness,Cables & Harness
+P044,11,2027-02-22,14.2,0.0,13.5,18,4.5,25,38.5,8.0,False,True,False,Sensor Harness,Cables & Harness
+P044,12,2027-03-01,16.3,0.0,22.3,18,0.0,0,22.3,,False,False,False,Sensor Harness,Cables & Harness
+P045,1,2026-12-14,24.9,250.0,365.1,16,0.0,0,365.1,,False,False,False,Control Panel Harness,Cables & Harness
+P045,2,2026-12-21,29.1,0.0,336.0,16,0.0,0,336.0,,False,False,False,Control Panel Harness,Cables & Harness
+P045,3,2026-12-28,41.6,70.0,364.4,16,0.0,0,364.4,,False,False,False,Control Panel Harness,Cables & Harness
+P045,4,2027-01-04,24.9,0.0,339.5,16,0.0,0,339.5,,False,False,False,Control Panel Harness,Cables & Harness
+P045,5,2027-01-11,29.1,55.0,365.4,16,0.0,0,365.4,,False,False,False,Control Panel Harness,Cables & Harness
+P045,6,2027-01-18,24.9,0.0,340.4,16,0.0,0,340.4,,False,False,False,Control Panel Harness,Cables & Harness
+P045,7,2027-01-25,24.9,90.0,405.5,16,0.0,0,405.5,,False,False,False,Control Panel Harness,Cables & Harness
+P045,8,2027-02-01,29.1,75.0,451.4,16,0.0,0,451.4,,False,False,False,Control Panel Harness,Cables & Harness
+P045,9,2027-02-08,29.1,80.0,502.3,16,0.0,0,502.3,,False,False,False,Control Panel Harness,Cables & Harness
+P045,10,2027-02-15,33.3,0.0,469.1,16,0.0,0,469.1,,False,False,False,Control Panel Harness,Cables & Harness
+P045,11,2027-02-22,33.3,0.0,435.8,16,0.0,0,435.8,,False,False,False,Control Panel Harness,Cables & Harness
+P045,12,2027-03-01,41.6,0.0,394.2,16,0.0,0,394.2,,False,False,False,Control Panel Harness,Cables & Harness
+P046,1,2026-12-14,18.5,0.0,129.5,22,0.0,0,129.5,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,2,2026-12-21,27.9,0.0,101.6,22,0.0,0,101.6,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,3,2026-12-28,24.8,0.0,76.8,22,0.0,0,76.8,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,4,2027-01-04,21.6,0.0,55.2,22,0.0,0,55.2,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,5,2027-01-11,29.9,0.0,25.3,22,0.0,0,25.3,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,6,2027-01-18,25.9,100.0,99.5,22,0.0,0,99.5,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,7,2027-01-25,18.5,0.0,80.9,22,0.0,0,80.9,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,8,2027-02-01,24.8,0.0,56.2,22,0.0,0,56.2,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,9,2027-02-08,24.8,0.0,31.4,22,0.0,0,31.4,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,10,2027-02-15,24.8,0.0,6.7,22,15.3,100,106.7,7.0,False,True,False,Ethernet Cable Assembly,Cables & Harness
+P046,11,2027-02-22,29.9,0.0,76.8,22,0.0,0,76.8,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P046,12,2027-03-01,23.7,0.0,53.1,22,0.0,0,53.1,,False,False,False,Ethernet Cable Assembly,Cables & Harness
+P047,1,2026-12-14,5.1,11.0,13.9,3,0.0,0,13.9,,False,False,False,Heater Cable,Cables & Harness
+P047,2,2026-12-21,5.1,0.0,8.8,3,0.0,0,8.8,,False,False,False,Heater Cable,Cables & Harness
+P047,3,2026-12-28,5.1,0.0,3.7,3,0.0,0,3.7,,False,False,False,Heater Cable,Cables & Harness
+P047,4,2027-01-04,6.1,0.0,-2.5,3,5.5,100,97.5,2.0,False,True,True,Heater Cable,Cables & Harness
+P047,5,2027-01-11,6.1,0.0,91.4,3,0.0,0,91.4,,False,False,False,Heater Cable,Cables & Harness
+P047,6,2027-01-18,5.1,0.0,86.3,3,0.0,0,86.3,,False,False,False,Heater Cable,Cables & Harness
+P047,7,2027-01-25,5.1,0.0,81.2,3,0.0,0,81.2,,False,False,False,Heater Cable,Cables & Harness
+P047,8,2027-02-01,6.1,100.0,175.1,3,0.0,0,175.1,,False,False,False,Heater Cable,Cables & Harness
+P047,9,2027-02-08,4.1,0.0,171.0,3,0.0,0,171.0,,False,False,False,Heater Cable,Cables & Harness
+P047,10,2027-02-15,5.1,0.0,165.9,3,0.0,0,165.9,,False,False,False,Heater Cable,Cables & Harness
+P047,11,2027-02-22,6.1,0.0,159.7,3,0.0,0,159.7,,False,False,False,Heater Cable,Cables & Harness
+P047,12,2027-03-01,5.1,0.0,154.6,3,0.0,0,154.6,,False,False,False,Heater Cable,Cables & Harness
+P048,1,2026-12-14,16.2,17.0,80.8,22,0.0,0,80.8,,False,False,False,Encoder Cable,Cables & Harness
+P048,2,2026-12-21,17.2,0.0,63.5,22,0.0,0,63.5,,False,False,False,Encoder Cable,Cables & Harness
+P048,3,2026-12-28,20.3,0.0,43.2,22,0.0,0,43.2,,False,False,False,Encoder Cable,Cables & Harness
+P048,4,2027-01-04,18.3,0.0,25.0,22,0.0,0,25.0,,False,False,False,Encoder Cable,Cables & Harness
+P048,5,2027-01-11,19.3,72.0,77.7,22,0.0,0,77.7,,False,False,False,Encoder Cable,Cables & Harness
+P048,6,2027-01-18,16.2,0.0,61.5,22,0.0,0,61.5,,False,False,False,Encoder Cable,Cables & Harness
+P048,7,2027-01-25,16.2,0.0,45.2,22,0.0,0,45.2,,False,False,False,Encoder Cable,Cables & Harness
+P048,8,2027-02-01,19.3,0.0,26.0,22,0.0,0,26.0,,False,False,False,Encoder Cable,Cables & Harness
+P048,9,2027-02-08,15.2,0.0,10.7,22,11.3,12,22.7,6.0,False,True,False,Encoder Cable,Cables & Harness
+P048,10,2027-02-15,18.3,0.0,4.5,22,17.5,18,22.5,7.0,False,True,False,Encoder Cable,Cables & Harness
+P048,11,2027-02-22,20.3,57.0,59.2,22,0.0,0,59.2,,False,False,False,Encoder Cable,Cables & Harness
+P048,12,2027-03-01,20.3,0.0,38.9,22,0.0,0,38.9,,False,False,False,Encoder Cable,Cables & Harness
+P049,1,2026-12-14,19.3,0.0,10.7,23,12.3,100,110.7,-2.0,True,True,False,Grounding Strap,Cables & Harness
+P049,2,2026-12-21,25.3,0.0,85.4,23,0.0,0,85.4,,False,False,False,Grounding Strap,Cables & Harness
+P049,3,2026-12-28,27.4,0.0,58.0,23,0.0,0,58.0,,False,False,False,Grounding Strap,Cables & Harness
+P049,4,2027-01-04,20.3,0.0,37.7,23,0.0,0,37.7,,False,False,False,Grounding Strap,Cables & Harness
+P049,5,2027-01-11,26.4,0.0,11.3,23,11.7,100,111.3,2.0,False,True,False,Grounding Strap,Cables & Harness
+P049,6,2027-01-18,25.4,100.0,186.0,23,0.0,0,186.0,,False,False,False,Grounding Strap,Cables & Harness
+P049,7,2027-01-25,18.3,0.0,167.7,23,0.0,0,167.7,,False,False,False,Grounding Strap,Cables & Harness
+P049,8,2027-02-01,23.3,100.0,244.4,23,0.0,0,244.4,,False,False,False,Grounding Strap,Cables & Harness
+P049,9,2027-02-08,22.3,100.0,322.1,23,0.0,0,322.1,,False,False,False,Grounding Strap,Cables & Harness
+P049,10,2027-02-15,25.4,0.0,296.8,23,0.0,0,296.8,,False,False,False,Grounding Strap,Cables & Harness
+P049,11,2027-02-22,25.3,0.0,271.4,23,0.0,0,271.4,,False,False,False,Grounding Strap,Cables & Harness
+P049,12,2027-03-01,23.3,0.0,248.2,23,0.0,0,248.2,,False,False,False,Grounding Strap,Cables & Harness
+P050,1,2026-12-14,6.1,0.0,20.9,5,0.0,0,20.9,,False,False,False,Interconnect Harness,Cables & Harness
+P050,2,2026-12-21,5.1,20.0,35.8,5,0.0,0,35.8,,False,False,False,Interconnect Harness,Cables & Harness
+P050,3,2026-12-28,7.1,0.0,28.7,5,0.0,0,28.7,,False,False,False,Interconnect Harness,Cables & Harness
+P050,4,2027-01-04,7.1,0.0,21.5,5,0.0,0,21.5,,False,False,False,Interconnect Harness,Cables & Harness
+P050,5,2027-01-11,6.1,0.0,15.4,5,0.0,0,15.4,,False,False,False,Interconnect Harness,Cables & Harness
+P050,6,2027-01-18,5.1,0.0,10.3,5,0.0,0,10.3,,False,False,False,Interconnect Harness,Cables & Harness
+P050,7,2027-01-25,5.1,0.0,5.2,5,0.0,0,5.2,,False,False,False,Interconnect Harness,Cables & Harness
+P050,8,2027-02-01,5.1,0.0,0.1,5,4.9,20,20.1,6.0,False,True,False,Interconnect Harness,Cables & Harness
+P050,9,2027-02-08,5.1,0.0,15.0,5,0.0,0,15.0,,False,False,False,Interconnect Harness,Cables & Harness
+P050,10,2027-02-15,7.1,0.0,7.9,5,0.0,0,7.9,,False,False,False,Interconnect Harness,Cables & Harness
+P050,11,2027-02-22,6.1,0.0,1.8,5,3.2,20,21.8,9.0,False,True,False,Interconnect Harness,Cables & Harness
+P050,12,2027-03-01,6.1,30.0,45.7,5,0.0,0,45.7,,False,False,False,Interconnect Harness,Cables & Harness
+P051,1,2026-12-14,19.4,127.0,245.6,26,0.0,0,245.6,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,2,2026-12-21,24.4,0.0,221.2,26,0.0,0,221.2,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,3,2026-12-28,23.4,100.0,297.8,26,0.0,0,297.8,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,4,2027-01-04,20.4,0.0,277.4,26,0.0,0,277.4,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,5,2027-01-11,27.5,0.0,249.9,26,0.0,0,249.9,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,6,2027-01-18,23.4,0.0,226.5,26,0.0,0,226.5,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,7,2027-01-25,18.3,0.0,208.2,26,0.0,0,208.2,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,8,2027-02-01,22.4,0.0,185.8,26,0.0,0,185.8,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,9,2027-02-08,21.4,100.0,264.4,26,0.0,0,264.4,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,10,2027-02-15,23.4,0.0,241.0,26,0.0,0,241.0,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,11,2027-02-22,25.4,0.0,215.6,26,0.0,0,215.6,,False,False,False,Power Distribution Cable,Cables & Harness
+P051,12,2027-03-01,21.4,0.0,194.2,26,0.0,0,194.2,,False,False,False,Power Distribution Cable,Cables & Harness
+P052,1,2026-12-14,4.1,0.0,28.9,5,0.0,0,28.9,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,2,2026-12-21,7.1,0.0,21.8,5,0.0,0,21.8,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,3,2026-12-28,6.1,0.0,15.7,5,0.0,0,15.7,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,4,2027-01-04,5.1,0.0,10.6,5,0.0,0,10.6,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,5,2027-01-11,7.1,0.0,3.4,5,1.6,50,53.4,0.0,True,True,False,Signal Cable Assembly,Cables & Harness
+P052,6,2027-01-18,7.1,0.0,46.3,5,0.0,0,46.3,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,7,2027-01-25,4.1,0.0,42.2,5,0.0,0,42.2,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,8,2027-02-01,6.1,0.0,36.1,5,0.0,0,36.1,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,9,2027-02-08,6.1,0.0,29.9,5,0.0,0,29.9,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,10,2027-02-15,6.1,0.0,23.8,5,0.0,0,23.8,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,11,2027-02-22,7.1,0.0,16.7,5,0.0,0,16.7,,False,False,False,Signal Cable Assembly,Cables & Harness
+P052,12,2027-03-01,5.1,0.0,11.6,5,0.0,0,11.6,,False,False,False,Signal Cable Assembly,Cables & Harness
+P053,1,2026-12-14,176.4,1594.0,1617.6,32,0.0,0,1617.6,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,2,2026-12-21,151.6,0.0,1465.9,32,0.0,0,1465.9,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,3,2026-12-28,176.4,0.0,1289.5,32,0.0,0,1289.5,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,4,2027-01-04,159.6,0.0,1129.9,32,0.0,0,1129.9,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,5,2027-01-11,188.6,0.0,941.3,32,0.0,0,941.3,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,6,2027-01-18,172.3,0.0,769.0,32,0.0,0,769.0,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,7,2027-01-25,151.6,0.0,617.4,32,0.0,0,617.4,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,8,2027-02-01,159.6,0.0,457.7,32,0.0,0,457.7,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,9,2027-02-08,118.8,1000.0,1338.9,32,0.0,0,1338.9,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,10,2027-02-15,176.4,0.0,1162.5,32,0.0,0,1162.5,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,11,2027-02-22,139.0,0.0,1023.5,32,0.0,0,1023.5,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P053,12,2027-03-01,130.9,1000.0,1892.6,32,0.0,0,1892.6,,False,False,False,SHCS Bolt M6 SS,Fasteners
+P054,1,2026-12-14,172.7,0.0,2182.3,143,0.0,0,2182.3,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,2,2026-12-21,218.1,1000.0,2964.2,143,0.0,0,2964.2,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,3,2026-12-28,230.5,1000.0,3733.7,143,0.0,0,3733.7,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,4,2027-01-04,185.1,0.0,3548.6,143,0.0,0,3548.6,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,5,2027-01-11,242.6,0.0,3306.0,143,0.0,0,3306.0,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,6,2027-01-18,185.3,0.0,3120.7,143,0.0,0,3120.7,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,7,2027-01-25,172.7,0.0,2948.0,143,0.0,0,2948.0,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,8,2027-02-01,205.7,0.0,2742.3,143,0.0,0,2742.3,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,9,2027-02-08,205.7,0.0,2536.5,143,0.0,0,2536.5,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,10,2027-02-15,214.0,0.0,2322.6,143,0.0,0,2322.6,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,11,2027-02-22,250.9,1000.0,3071.7,143,0.0,0,3071.7,,False,False,False,Hex Nut M8 SS,Fasteners
+P054,12,2027-03-01,242.6,0.0,2829.0,143,0.0,0,2829.0,,False,False,False,Hex Nut M8 SS,Fasteners
+P055,1,2026-12-14,173.0,0.0,535.0,86,0.0,0,535.0,,False,False,False,Flat Washer M6,Fasteners
+P055,2,2026-12-21,168.4,0.0,366.6,86,0.0,0,366.6,,False,False,False,Flat Washer M6,Fasteners
+P055,3,2026-12-28,201.5,750.0,915.1,86,0.0,0,915.1,,False,False,False,Flat Washer M6,Fasteners
+P055,4,2027-01-04,164.5,750.0,1500.6,86,0.0,0,1500.6,,False,False,False,Flat Washer M6,Fasteners
+P055,5,2027-01-11,197.4,0.0,1303.2,86,0.0,0,1303.2,,False,False,False,Flat Washer M6,Fasteners
+P055,6,2027-01-18,172.6,0.0,1130.6,86,0.0,0,1130.6,,False,False,False,Flat Washer M6,Fasteners
+P055,7,2027-01-25,152.3,0.0,978.3,86,0.0,0,978.3,,False,False,False,Flat Washer M6,Fasteners
+P055,8,2027-02-01,164.4,0.0,813.8,86,0.0,0,813.8,,False,False,False,Flat Washer M6,Fasteners
+P055,9,2027-02-08,147.8,750.0,1416.0,86,0.0,0,1416.0,,False,False,False,Flat Washer M6,Fasteners
+P055,10,2027-02-15,193.3,0.0,1222.7,86,0.0,0,1222.7,,False,False,False,Flat Washer M6,Fasteners
+P055,11,2027-02-22,168.3,0.0,1054.3,86,0.0,0,1054.3,,False,False,False,Flat Washer M6,Fasteners
+P055,12,2027-03-01,168.6,0.0,885.8,86,0.0,0,885.8,,False,False,False,Flat Washer M6,Fasteners
+P056,1,2026-12-14,376.8,2532.0,3623.2,407,0.0,0,3623.2,,False,False,False,Threaded Insert M5,Fasteners
+P056,2,2026-12-21,418.0,1000.0,4205.2,407,0.0,0,4205.2,,False,False,False,Threaded Insert M5,Fasteners
+P056,3,2026-12-28,515.9,1000.0,4689.3,407,0.0,0,4689.3,,False,False,False,Threaded Insert M5,Fasteners
+P056,4,2027-01-04,413.8,0.0,4275.5,407,0.0,0,4275.5,,False,False,False,Threaded Insert M5,Fasteners
+P056,5,2027-01-11,450.8,0.0,3824.7,407,0.0,0,3824.7,,False,False,False,Threaded Insert M5,Fasteners
+P056,6,2027-01-18,397.7,2250.0,5677.0,407,0.0,0,5677.0,,False,False,False,Threaded Insert M5,Fasteners
+P056,7,2027-01-25,356.3,1250.0,6570.7,407,0.0,0,6570.7,,False,False,False,Threaded Insert M5,Fasteners
+P056,8,2027-02-01,417.9,2750.0,8902.8,407,0.0,0,8902.8,,False,False,False,Threaded Insert M5,Fasteners
+P056,9,2027-02-08,389.2,0.0,8513.6,407,0.0,0,8513.6,,False,False,False,Threaded Insert M5,Fasteners
+P056,10,2027-02-15,467.0,0.0,8046.6,407,0.0,0,8046.6,,False,False,False,Threaded Insert M5,Fasteners
+P056,11,2027-02-22,467.1,0.0,7579.5,407,0.0,0,7579.5,,False,False,False,Threaded Insert M5,Fasteners
+P056,12,2027-03-01,478.8,0.0,7100.7,407,0.0,0,7100.7,,False,False,False,Threaded Insert M5,Fasteners
+P057,1,2026-12-14,32.9,500.0,697.1,52,0.0,0,697.1,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,2,2026-12-21,57.5,0.0,639.6,52,0.0,0,639.6,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,3,2026-12-28,49.3,0.0,590.3,52,0.0,0,590.3,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,4,2027-01-04,41.1,0.0,549.2,52,0.0,0,549.2,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,5,2027-01-11,57.5,0.0,491.7,52,0.0,0,491.7,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,6,2027-01-18,57.5,0.0,434.2,52,0.0,0,434.2,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,7,2027-01-25,32.9,0.0,401.3,52,0.0,0,401.3,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,8,2027-02-01,49.3,0.0,352.0,52,0.0,0,352.0,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,9,2027-02-08,49.3,0.0,302.7,52,0.0,0,302.7,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,10,2027-02-15,49.3,0.0,253.4,52,0.0,0,253.4,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,11,2027-02-22,57.5,0.0,195.9,52,0.0,0,195.9,,False,False,False,Dowel Pin 6mm,Fasteners
+P057,12,2027-03-01,41.1,0.0,154.8,52,0.0,0,154.8,,False,False,False,Dowel Pin 6mm,Fasteners
+P058,1,2026-12-14,49.5,430.0,777.5,36,0.0,0,777.5,,False,False,False,Spring Washer M8,Fasteners
+P058,2,2026-12-21,57.8,0.0,719.7,36,0.0,0,719.7,,False,False,False,Spring Washer M8,Fasteners
+P058,3,2026-12-28,82.5,0.0,637.2,36,0.0,0,637.2,,False,False,False,Spring Washer M8,Fasteners
+P058,4,2027-01-04,49.5,0.0,587.6,36,0.0,0,587.6,,False,False,False,Spring Washer M8,Fasteners
+P058,5,2027-01-11,57.8,0.0,529.9,36,0.0,0,529.9,,False,False,False,Spring Washer M8,Fasteners
+P058,6,2027-01-18,49.5,0.0,480.3,36,0.0,0,480.3,,False,False,False,Spring Washer M8,Fasteners
+P058,7,2027-01-25,49.5,0.0,430.8,36,0.0,0,430.8,,False,False,False,Spring Washer M8,Fasteners
+P058,8,2027-02-01,57.8,0.0,373.1,36,0.0,0,373.1,,False,False,False,Spring Washer M8,Fasteners
+P058,9,2027-02-08,57.8,0.0,315.3,36,0.0,0,315.3,,False,False,False,Spring Washer M8,Fasteners
+P058,10,2027-02-15,66.0,0.0,249.2,36,0.0,0,249.2,,False,False,False,Spring Washer M8,Fasteners
+P058,11,2027-02-22,66.0,0.0,183.2,36,0.0,0,183.2,,False,False,False,Spring Washer M8,Fasteners
+P058,12,2027-03-01,82.5,0.0,100.7,36,0.0,0,100.7,,False,False,False,Spring Washer M8,Fasteners
+P059,1,2026-12-14,234.7,0.0,1090.3,164,0.0,0,1090.3,,False,False,False,Cable Tie Pack,Fasteners
+P059,2,2026-12-21,242.9,750.0,1597.4,164,0.0,0,1597.4,,False,False,False,Cable Tie Pack,Fasteners
+P059,3,2026-12-28,340.1,2250.0,3507.2,164,0.0,0,3507.2,,False,False,False,Cable Tie Pack,Fasteners
+P059,4,2027-01-04,234.8,0.0,3272.5,164,0.0,0,3272.5,,False,False,False,Cable Tie Pack,Fasteners
+P059,5,2027-01-11,259.0,750.0,3763.4,164,0.0,0,3763.4,,False,False,False,Cable Tie Pack,Fasteners
+P059,6,2027-01-18,226.6,0.0,3536.8,164,0.0,0,3536.8,,False,False,False,Cable Tie Pack,Fasteners
+P059,7,2027-01-25,218.6,750.0,4068.2,164,0.0,0,4068.2,,False,False,False,Cable Tie Pack,Fasteners
+P059,8,2027-02-01,242.9,0.0,3825.3,164,0.0,0,3825.3,,False,False,False,Cable Tie Pack,Fasteners
+P059,9,2027-02-08,234.9,1000.0,4590.4,164,0.0,0,4590.4,,False,False,False,Cable Tie Pack,Fasteners
+P059,10,2027-02-15,291.5,1000.0,5298.9,164,0.0,0,5298.9,,False,False,False,Cable Tie Pack,Fasteners
+P059,11,2027-02-22,267.3,0.0,5031.6,164,0.0,0,5031.6,,False,False,False,Cable Tie Pack,Fasteners
+P059,12,2027-03-01,316.0,0.0,4715.6,164,0.0,0,4715.6,,False,False,False,Cable Tie Pack,Fasteners
+P060,1,2026-12-14,80.1,500.0,792.9,35,0.0,0,792.9,,False,False,False,Panel Screw M4,Fasteners
+P060,2,2026-12-21,64.1,0.0,728.8,35,0.0,0,728.8,,False,False,False,Panel Screw M4,Fasteners
+P060,3,2026-12-28,80.1,0.0,648.6,35,0.0,0,648.6,,False,False,False,Panel Screw M4,Fasteners
+P060,4,2027-01-04,64.1,500.0,1084.5,35,0.0,0,1084.5,,False,False,False,Panel Screw M4,Fasteners
+P060,5,2027-01-11,80.1,500.0,1504.4,35,0.0,0,1504.4,,False,False,False,Panel Screw M4,Fasteners
+P060,6,2027-01-18,80.1,0.0,1424.3,35,0.0,0,1424.3,,False,False,False,Panel Screw M4,Fasteners
+P060,7,2027-01-25,64.1,0.0,1360.2,35,0.0,0,1360.2,,False,False,False,Panel Screw M4,Fasteners
+P060,8,2027-02-01,64.1,0.0,1296.1,35,0.0,0,1296.1,,False,False,False,Panel Screw M4,Fasteners
+P060,9,2027-02-08,48.1,0.0,1248.0,35,0.0,0,1248.0,,False,False,False,Panel Screw M4,Fasteners
+P060,10,2027-02-15,80.1,0.0,1167.9,35,0.0,0,1167.9,,False,False,False,Panel Screw M4,Fasteners
+P060,11,2027-02-22,48.1,0.0,1119.8,35,0.0,0,1119.8,,False,False,False,Panel Screw M4,Fasteners
+P060,12,2027-03-01,48.1,0.0,1071.7,35,0.0,0,1071.7,,False,False,False,Panel Screw M4,Fasteners

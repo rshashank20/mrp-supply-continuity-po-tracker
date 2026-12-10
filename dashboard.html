@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>MRP Supply Continuity &amp; PO Tracker</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f4f7fa;color:#17222e}
+header{background:#0f2a44;color:#fff;padding:22px 32px}
+header h1{margin:0;font-size:22px} header p{margin:6px 0 0;opacity:.85;font-size:13px}
+main{padding:24px 32px;max-width:1240px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.card-num{font-size:26px;font-weight:700;color:#0f2a44}
+.card-label{font-weight:600;margin-top:2px} .card-sub{color:#5a6b7c;font-size:12px;margin-top:2px}
+section{background:#fff;border-radius:10px;padding:18px 20px;margin-top:18px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h2{font-size:16px;color:#0f2a44;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #e3ebf2}
+th{background:#eaf2f8}
+.bar-row{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:13px}
+.bar-label{width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{flex:1;background:#eaf2f8;border-radius:4px;height:14px}
+.bar{height:14px;border-radius:4px} .bar-val{width:110px;text-align:right;font-weight:600}
+.note{color:#5a6b7c;font-size:12px}
+</style></head><body>
+<header><h1>MRP-Driven Supply Continuity &amp; PO Tracker</h1>
+<p>12-week horizon from 2026-12-14 &middot; 60 purchased parts &middot;
+12 suppliers &middot; Synthetic manufacturing scenario (seeded) — not real company data</p></header>
+<main>
+<div class="cards"><div class="card"><div class="card-num">31</div><div class="card-label">Parts at risk</div><div class="card-sub">11 in projected shortage</div></div>
+<div class="card"><div class="card-num">41</div><div class="card-label">Past-due releases</div><div class="card-sub">expedite / pull-in needed</div></div>
+<div class="card"><div class="card-num">21</div><div class="card-label">Overdue POs</div><div class="card-sub">₹48.61 L open value</div></div>
+<div class="card"><div class="card-num">55</div><div class="card-label">Pull-in actions</div><div class="card-sub">₹195.67 L</div></div>
+<div class="card"><div class="card-num">55</div><div class="card-label">Push-out actions</div><div class="card-sub">₹207.22 L cash deferred</div></div>
+<div class="card"><div class="card-num">₹169.81 L</div><div class="card-label">Excess inventory</div><div class="card-sub">above 12w demand + safety stock</div></div>
+<div class="card"><div class="card-num">₹664.92 L</div><div class="card-label">Open PO value</div><div class="card-sub">180 lines</div></div>
+<div class="card"><div class="card-num">89.7%</div><div class="card-label">Avg supplier OTIF</div><div class="card-sub">worst: GlobalParts Sourcing 60.0%</div></div></div>
+<section><h2>Top 15 exception actions (of 203)</h2>
+<table><tr><th>Priority</th><th>Score</th><th>Action</th><th>Part</th><th>Supplier</th>
+<th>Qty</th><th>Value</th><th>Need date</th><th>Current ETA</th><th>Owner</th></tr>
+<tr><td>P1-Critical</td><td>97</td><td>EXPEDITE_NEW_ORDER</td><td>Power Supply Module</td><td>SUP12</td><td>48</td><td>₹5.50 L</td><td>2026-12-14</td><td>-</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>90</td><td>PULL_IN</td><td>Power Supply Module</td><td>SUP12</td><td>132</td><td>₹16.45 L</td><td>2026-12-14</td><td>2027-02-20</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>90</td><td>PULL_IN</td><td>Power Supply Module</td><td>SUP12</td><td>80</td><td>₹9.07 L</td><td>2026-12-14</td><td>2027-03-03</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>90</td><td>PULL_IN</td><td>Power Supply Module</td><td>SUP04</td><td>65</td><td>₹7.17 L</td><td>2026-12-14</td><td>2027-01-24</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>88</td><td>EXPEDITE_NEW_ORDER</td><td>Encoder Interface</td><td>SUP03</td><td>100</td><td>₹3.88 L</td><td>2027-01-04</td><td>-</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>88</td><td>EXPEDITE_NEW_ORDER</td><td>Humidity Sensor</td><td>SUP05</td><td>50</td><td>₹1.96 L</td><td>2027-01-04</td><td>-</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>87</td><td>EXPEDITE_NEW_ORDER</td><td>Bearing Housing</td><td>SUP10</td><td>5</td><td>₹34,504</td><td>2026-12-14</td><td>-</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>87</td><td>EXPEDITE_NEW_ORDER</td><td>Motor Power Cable</td><td>SUP12</td><td>50</td><td>₹29,546</td><td>2026-12-21</td><td>-</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>86</td><td>PULL_IN</td><td>Encoder Interface</td><td>SUP03</td><td>150</td><td>₹6.06 L</td><td>2027-01-04</td><td>2027-01-24</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>85</td><td>PULL_IN</td><td>Power Supply Module</td><td>SUP12</td><td>38</td><td>₹4.61 L</td><td>2026-12-14</td><td>2027-01-23</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>85</td><td>SHORTAGE_RISK</td><td>Heater Cable</td><td>SUP08</td><td>100</td><td>₹3.67 L</td><td>2027-01-04</td><td>-</td><td>Planning</td></tr>
+<tr><td>P1-Critical</td><td>85</td><td>PULL_IN</td><td>Bearing Housing</td><td>SUP10</td><td>22</td><td>₹1.64 L</td><td>2026-12-14</td><td>2027-02-22</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>85</td><td>PULL_IN</td><td>Bearing Housing</td><td>SUP02</td><td>20</td><td>₹1.50 L</td><td>2026-12-14</td><td>2027-01-24</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>85</td><td>PULL_IN</td><td>Bearing Housing</td><td>SUP10</td><td>16</td><td>₹1.10 L</td><td>2026-12-14</td><td>2027-01-21</td><td>Buyer</td></tr>
+<tr><td>P1-Critical</td><td>84</td><td>OVERDUE_PO</td><td>Proximity Sensor</td><td>SUP05</td><td>54</td><td>₹4.95 L</td><td>2026-12-10</td><td>2026-12-10</td><td>Buyer</td></tr></table>
+<p class="note">Full list with recommended dates and detail: data/processed/exception_actions.csv or the Excel workbook.</p></section>
+<section><h2>Excess inventory value by part (top 8)</h2>
+<div class="bar-row"><span class="bar-label">Signal Amplifier</span><div class="bar-track"><div class="bar" style="width:100.0%;background:#c0392b"></div></div><span class="bar-val">₹5,442,977</span></div>
+<div class="bar-row"><span class="bar-label">Heater Controller</span><div class="bar-track"><div class="bar" style="width:50.5%;background:#c0392b"></div></div><span class="bar-val">₹2,747,749</span></div>
+<div class="bar-row"><span class="bar-label">Proximity Sensor</span><div class="bar-track"><div class="bar" style="width:45.3%;background:#c0392b"></div></div><span class="bar-val">₹2,466,286</span></div>
+<div class="bar-row"><span class="bar-label">Alignment Fixture</span><div class="bar-track"><div class="bar" style="width:33.7%;background:#c0392b"></div></div><span class="bar-val">₹1,833,965</span></div>
+<div class="bar-row"><span class="bar-label">Hex Nut M8 SS</span><div class="bar-track"><div class="bar" style="width:10.0%;background:#c0392b"></div></div><span class="bar-val">₹542,216</span></div>
+<div class="bar-row"><span class="bar-label">Level Sensor</span><div class="bar-track"><div class="bar" style="width:8.1%;background:#c0392b"></div></div><span class="bar-val">₹439,322</span></div>
+<div class="bar-row"><span class="bar-label">Motor Adapter</span><div class="bar-track"><div class="bar" style="width:7.8%;background:#c0392b"></div></div><span class="bar-val">₹425,930</span></div>
+<div class="bar-row"><span class="bar-label">Flow Sensor</span><div class="bar-track"><div class="bar" style="width:7.2%;background:#c0392b"></div></div><span class="bar-val">₹391,890</span></div></section>
+<section><h2>Supplier OTIF % (historical deliveries)</h2>
+<div class="bar-row"><span class="bar-label">TorqueFast Hardware</span><div class="bar-track"><div class="bar" style="width:100.0%;background:#0e7c7b"></div></div><span class="bar-val">98.2%</span></div>
+<div class="bar-row"><span class="bar-label">PneumaFlow Controls</span><div class="bar-track"><div class="bar" style="width:98.7%;background:#0e7c7b"></div></div><span class="bar-val">96.9%</span></div>
+<div class="bar-row"><span class="bar-label">SenseCore Instruments</span><div class="bar-track"><div class="bar" style="width:98.4%;background:#0e7c7b"></div></div><span class="bar-val">96.6%</span></div>
+<div class="bar-row"><span class="bar-label">VoltEdge Electronics</span><div class="bar-track"><div class="bar" style="width:96.0%;background:#0e7c7b"></div></div><span class="bar-val">94.3%</span></div>
+<div class="bar-row"><span class="bar-label">OptiSignal Devices</span><div class="bar-track"><div class="bar" style="width:95.7%;background:#0e7c7b"></div></div><span class="bar-val">94.0%</span></div>
+<div class="bar-row"><span class="bar-label">Apex CNC Systems</span><div class="bar-track"><div class="bar" style="width:94.6%;background:#0e7c7b"></div></div><span class="bar-val">92.9%</span></div>
+<div class="bar-row"><span class="bar-label">PrecisionWorks Components</span><div class="bar-track"><div class="bar" style="width:94.4%;background:#0e7c7b"></div></div><span class="bar-val">92.7%</span></div>
+<div class="bar-row"><span class="bar-label">HarnessPro Cables</span><div class="bar-track"><div class="bar" style="width:93.6%;background:#0e7c7b"></div></div><span class="bar-val">91.9%</span></div>
+<div class="bar-row"><span class="bar-label">MechaSeal Industries</span><div class="bar-track"><div class="bar" style="width:90.9%;background:#0e7c7b"></div></div><span class="bar-val">89.3%</span></div>
+<div class="bar-row"><span class="bar-label">AirLogic Valves</span><div class="bar-track"><div class="bar" style="width:87.1%;background:#0e7c7b"></div></div><span class="bar-val">85.5%</span></div>
+<div class="bar-row"><span class="bar-label">CircuitNest India</span><div class="bar-track"><div class="bar" style="width:85.8%;background:#0e7c7b"></div></div><span class="bar-val">84.3%</span></div>
+<div class="bar-row"><span class="bar-label">GlobalParts Sourcing</span><div class="bar-track"><div class="bar" style="width:61.1%;background:#0e7c7b"></div></div><span class="bar-val">60.0%</span></div></section>
+<section><h2>Sensitivity: demand +20%</h2>
+<p>Parts in projected shortage rise from <b>11</b> to
+<b>20</b>; shortage part-weeks from
+<b>19</b> to <b>42</b>;
+planned order value rises to <b>₹255.34 L</b> and past-due
+releases from <b>41</b> to <b>51</b>.
+Supply does not flex inside supplier lead times — the buffer is safety stock plus pull-ins.</p></section>
+</main></body></html>

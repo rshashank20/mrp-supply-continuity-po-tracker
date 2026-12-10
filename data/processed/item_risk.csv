@@ -1,0 +1,61 @@
+part_id,part_name,category,abc_class,criticality,primary_supplier_id,unit_cost_inr,lead_time_days,available_qty,quality_hold_qty,open_po_qty,gross_requirement_12w,weeks_of_cover,excess_qty,excess_value_inr,first_below_safety_week,first_shortage_week,planned_order_qty,planned_order_value_inr,past_due_releases,risk_status
+P009,Motor Adapter,Machined Parts,C,Major,SUP02,3136.45,42,7,0,200,64.2,38.7,135.8,425929.91,1.0,,100,313645.0,1,BELOW SAFETY STOCK
+P025,Flow Sensor,Sensors,A,Major,SUP05,16127.15,25,30,0,365,358.7,13.2,24.3,391889.75,1.0,,15,241907.25,1,BELOW SAFETY STOCK
+P036,Flow Control Valve,Pneumatics,C,Minor,SUP10,3833.57,15,8,0,100,64.2,20.2,39.8,152576.09,1.0,,50,191678.5,1,BELOW SAFETY STOCK
+P012,Bearing Housing,Machined Parts,C,Critical,SUP10,6900.83,33,11,0,75,63.0,16.4,17.0,117314.11,1.0,,10,69008.3,2,BELOW SAFETY STOCK
+P049,Grounding Strap,Cables & Harness,B,Minor,SUP04,2427.39,20,30,1,300,282.0,14.0,25.0,60684.75,1.0,,200,485478.0,1,BELOW SAFETY STOCK
+P004,Mounting Plate,Machined Parts,B,Minor,SUP10,3570.71,42,148,0,125,244.6,13.4,3.4,12140.41,6.0,,25,89267.75,1,BELOW SAFETY STOCK
+P001,Vacuum Flange,Machined Parts,A,Major,SUP10,13464.79,35,60,0,130,213.2,10.7,0.0,0.0,3.0,,45,605915.55,1,BELOW SAFETY STOCK
+P007,Guide Rail Block,Machined Parts,B,Major,SUP10,5086.4,43,38,0,46,127.6,7.9,0.0,0.0,3.0,,58,295011.2,5,BELOW SAFETY STOCK
+P011,Gas Manifold Block,Machined Parts,B,Minor,SUP10,13500.46,42,25,4,21,63.4,8.7,0.0,0.0,4.0,,30,405013.8,1,BELOW SAFETY STOCK
+P013,Controller PCB,Electronics,A,Major,SUP04,9009.53,57,102,0,138,256.8,11.2,0.0,0.0,9.0,,53,477505.09,1,BELOW SAFETY STOCK
+P014,Power Supply Module,Electronics,A,Critical,SUP12,11450.79,47,56,0,315,407.9,10.9,0.0,0.0,1.0,,212,2427567.48,5,BELOW SAFETY STOCK
+P016,I/O Expansion Board,Electronics,C,Major,SUP12,5376.4,30,20,0,42,70.0,10.6,0.0,0.0,2.0,,20,107528.0,1,BELOW SAFETY STOCK
+P018,Relay Module,Electronics,C,Major,SUP04,3938.0,39,34,0,51,127.6,8.0,0.0,0.0,4.0,,60,236280.0,2,BELOW SAFETY STOCK
+P019,Encoder Interface,Electronics,A,Critical,SUP03,3877.38,44,68,0,350,448.2,11.2,0.0,0.0,4.0,,100,387738.0,1,BELOW SAFETY STOCK
+P021,Safety Interlock Board,Electronics,C,Minor,SUP04,3173.43,40,9,0,0,39.5,2.7,0.0,0.0,2.0,,50,158671.5,1,BELOW SAFETY STOCK
+P024,Temperature Sensor RTD,Sensors,C,Major,SUP07,5307.63,40,12,0,45,72.0,9.5,0.0,0.0,4.0,,40,212305.2,3,BELOW SAFETY STOCK
+P027,Vacuum Gauge Sensor,Sensors,C,Major,SUP07,1683.45,32,40,0,50,176.0,6.1,0.0,0.0,2.0,,120,202014.0,3,BELOW SAFETY STOCK
+P028,Position Encoder,Sensors,B,Minor,SUP07,1998.02,25,62,0,250,348.8,10.7,0.0,0.0,4.0,,100,199802.0,1,BELOW SAFETY STOCK
+P043,Motor Power Cable,Cables & Harness,C,Critical,SUP12,590.92,21,36,0,279,300.0,12.6,0.0,0.0,2.0,,100,59092.0,1,BELOW SAFETY STOCK
+P052,Signal Cable Assembly,Cables & Harness,C,Critical,SUP08,1371.21,30,33,0,0,71.2,5.6,0.0,0.0,5.0,,50,68560.5,1,BELOW SAFETY STOCK
+P017,Signal Amplifier,Electronics,A,Major,SUP03,21104.99,62,159,0,413,292.1,23.5,257.9,5442976.92,,,0,0.0,0,EXCESS
+P020,Heater Controller,Electronics,A,Major,SUP04,8418.35,33,168,0,657,450.6,22.0,326.4,2747749.44,,,0,0.0,0,EXCESS
+P026,Proximity Sensor,Sensors,A,Critical,SUP07,8539.77,24,131,0,814,592.2,19.1,288.8,2466285.58,,,0,0.0,0,EXCESS
+P010,Alignment Fixture,Machined Parts,A,Critical,SUP10,9791.59,29,266,0,330,376.7,19.0,187.3,1833964.81,,,0,0.0,0,EXCESS
+P054,Hex Nut M8 SS,Fasteners,C,Major,SUP02,201.86,15,2355,0,3000,2525.9,25.4,2686.1,542216.15,,,0,0.0,0,EXCESS
+P032,Level Sensor,Sensors,C,Major,SUP07,3761.32,28,24,0,150,51.2,40.8,116.8,439322.18,,,0,0.0,0,EXCESS
+P022,Communication Gateway,Electronics,B,Minor,SUP04,16783.57,44,53,0,50,71.9,17.2,22.1,370916.9,,,0,0.0,0,EXCESS
+P053,SHCS Bolt M6 SS,Fasteners,C,Major,SUP09,179.97,10,200,124,3594,1901.2,23.9,1860.8,334888.18,,,0,0.0,0,EXCESS
+P015,Stepper Driver,Electronics,C,Critical,SUP04,4482.76,37,59,0,150,127.3,19.7,66.7,299000.09,,,0,0.0,0,EXCESS
+P038,Vacuum Ejector,Pneumatics,A,Critical,SUP06,12330.07,21,31,0,209,210.7,13.7,17.3,213310.21,,,0,0.0,0,EXCESS
+P056,Threaded Insert M5,Fasteners,C,Minor,SUP12,30.48,10,1468,0,10782,5149.3,28.5,6693.7,204023.98,,,0,0.0,0,EXCESS
+P051,Power Distribution Cable,Cables & Harness,C,Minor,SUP12,1190.86,14,138,0,327,270.8,20.6,168.2,200302.65,,,0,0.0,0,EXCESS
+P045,Control Panel Harness,Cables & Harness,C,Major,SUP08,364.54,17,140,0,620,365.8,24.9,378.2,137869.03,,,0,0.0,0,EXCESS
+P059,Cable Tie Pack,Fasteners,C,Critical,SUP02,23.77,13,1325,0,6500,3109.3,30.2,4551.7,108193.91,,,0,0.0,0,EXCESS
+P037,Air Filter Regulator,Pneumatics,C,Major,SUP07,1850.15,19,26,0,100,71.5,21.1,47.5,87882.12,,,0,0.0,0,EXCESS
+P041,Proportional Valve,Pneumatics,B,Critical,SUP07,2200.06,38,178,0,427,499.3,14.5,37.7,82942.26,10.0,,50,110003.0,0,EXCESS
+P042,Quick Exhaust Valve,Pneumatics,B,Minor,SUP10,1464.97,40,565,0,135,603.9,13.9,36.1,52885.42,,,0,0.0,0,EXCESS
+P055,Flat Washer M6,Fasteners,C,Major,SUP02,53.73,8,708,71,2250,2072.1,17.1,799.9,42978.63,,,0,0.0,0,EXCESS
+P060,Panel Screw M4,Fasteners,C,Major,SUP02,17.6,9,373,74,1500,801.2,28.1,1036.8,18247.68,,,0,0.0,0,EXCESS
+P057,Dowel Pin 6mm,Fasteners,C,Minor,SUP12,18.31,13,230,27,500,575.2,15.2,102.8,1882.27,,,0,0.0,0,EXCESS
+P058,Spring Washer M8,Fasteners,C,Critical,SUP02,23.08,11,397,0,430,726.2,13.7,64.8,1495.58,,,0,0.0,0,EXCESS
+P050,Interconnect Harness,Cables & Harness,C,Critical,SUP04,1772.26,14,27,10,50,71.2,13.0,0.8,1417.81,8.0,,40,70890.4,0,EXCESS
+P005,Valve Body,Machined Parts,B,Critical,SUP10,2183.63,31,75,0,373,478.9,11.2,0.0,0.0,11.0,,100,218363.0,0,EXCESS
+P023,Pressure Transducer,Sensors,C,Critical,SUP11,5214.06,41,36,0,41,77.1,12.0,0.0,0.0,9.0,,20,104281.2,0,EXCESS
+P039,Check Valve,Pneumatics,B,Minor,SUP06,14653.56,18,36,0,51,89.2,11.7,0.0,0.0,9.0,,20,293071.2,0,EXCESS
+P040,Fitting Manifold,Pneumatics,B,Minor,SUP10,3433.17,39,202,0,264,479.5,11.7,0.0,0.0,11.0,,100,343317.0,0,EXCESS
+P046,Ethernet Cable Assembly,Cables & Harness,C,Major,SUP04,1536.46,16,148,64,100,295.1,10.1,0.0,0.0,10.0,,100,153646.0,0,EXCESS
+P048,Encoder Cable,Cables & Harness,B,Major,SUP12,5260.19,16,80,0,146,217.1,12.5,0.0,0.0,9.0,,30,157805.7,0,EXCESS
+P044,Sensor Harness,Cables & Harness,C,Major,SUP12,3392.15,20,108,36,25,160.7,9.9,0.0,0.0,7.0,,75,254411.25,0,HEALTHY
+P047,Heater Cable,Cables & Harness,C,Critical,SUP08,3667.56,14,8,0,111,64.2,22.2,51.8,189979.61,4.0,4.0,100,366756.0,0,SHORTAGE
+P002,Chamber Bracket,Machined Parts,C,Major,SUP02,8694.63,46,2,0,25,39.5,8.2,0.0,0.0,1.0,1.0,40,347785.2,2,SHORTAGE
+P003,Precision Shaft,Machined Parts,B,Major,SUP02,6606.8,45,10,2,65,150.0,6.0,0.0,0.0,1.0,1.0,95,627646.0,3,SHORTAGE
+P006,Heat Sink Block,Machined Parts,B,Major,SUP01,11858.47,40,16,0,45,71.5,10.2,0.0,0.0,10.0,12.0,20,237169.4,0,SHORTAGE
+P008,Seal Housing,Machined Parts,A,Minor,SUP01,9417.02,27,171,0,386,721.5,9.3,0.0,0.0,9.0,10.0,195,1836318.9,0,SHORTAGE
+P029,Humidity Sensor,Sensors,B,Critical,SUP05,3924.32,37,109,0,50,360.8,5.3,0.0,0.0,4.0,4.0,250,981080.0,2,SHORTAGE
+P030,Current Sensor,Sensors,B,Major,SUP05,5712.71,34,117,0,81,280.7,8.5,0.0,0.0,7.0,7.0,100,571271.0,0,SHORTAGE
+P031,Optical Limit Sensor,Sensors,A,Major,SUP05,20199.79,34,120,0,134,300.8,10.1,0.0,0.0,10.0,11.0,58,1171587.82,0,SHORTAGE
+P033,Solenoid Valve,Pneumatics,C,Major,SUP06,8808.2,14,17,0,20,71.5,6.2,0.0,0.0,3.0,3.0,40,352328.0,0,SHORTAGE
+P034,Pneumatic Cylinder,Pneumatics,B,Major,SUP06,5493.45,17,90,0,170,268.0,11.6,0.0,0.0,12.0,12.0,21,115362.45,0,SHORTAGE
+P035,Pressure Regulator,Pneumatics,B,Critical,SUP10,7381.81,22,16,0,77,123.7,9.0,0.0,0.0,8.0,10.0,45,332181.45,0,SHORTAGE
